@@ -64,6 +64,19 @@ Updated: 2026-11-23 16:10 ET. **Q3 done** (all tasks; `SUMMARY_Q3.md`), ahead of
 - A runtime-forced early hand-back is resumed with a neutral message and the deadline is extended by the idle time; active and wall time are reported for every run (Kevin, Nov 20).
 - Disk 99 GB free on Nov 20 10:50 ET (validator dirs ~4.2 GB each, 112 GB total; compile cache 72 GB, active). Enough for A2/C2; pre-sharding the final-bench candidates (59 GB each) would need deletions — not planned.
 
+# Q7 queue state (queue: `docs/queues/Q7.md`, read-only; Nov 29–30)
+
+Updated: 2026-11-29 14:50 ET. CPU and analysis only (no compiles, no device jobs). Deadline: everything pushed by Sun Nov 30 21:00 ET. Frozen files under `results/final/` stay untouched; outputs go to `SUPPLEMENT.md`, `bucket_invariance.csv`, `NUMBERS_SUPP.md`.
+
+## Tasks
+| Task | Status | Paths |
+|---|---|---|
+| Start of session | done Nov 29 14:45: no job running, device idle; CLAUDE.md reading list → Q7 | – |
+| T1 bucket-invariance table | running | `tools/q7_t1.sh`, `results/phase1/q7_t1/` |
+| T2 fix SUPPLEMENT.md | pending | `results/final/SUPPLEMENT.md` |
+| T3 NUMBERS_SUPP.md | pending | `results/final/NUMBERS_SUPP.md` |
+| Wrap-up | pending | – |
+
 # Q6 queue state (queue: `docs/queues/Q6.md`, read-only; Nov 28–30)
 
 Updated: 2026-11-29 10:15 ET. **Q6 done; device idle; ready for the final AMI.** Deadlines (ET): no new device job after Sun Nov 30 15:00; pushed and idle by 18:00. Results → `results/final/SUPPLEMENT.md` (post-freeze supplementary); `results/final/` frozen otherwise.

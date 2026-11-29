@@ -25,3 +25,4 @@
 - 2026-11-27 01:00 ET — Q4 T4 at 4096 done (XLA/B/C/V pass). Q4 + Q4b complete. Q5 T6 final session started 00:55 ET (54 runs).
 - 2026-11-27 07:00 ET — daily written; Q5 T6 at 768 round 4/5; on track for the Sun 18:00 freeze.
 - 2026-11-28 03:40 ET — Q5 done: T6 (54/54), T7 figures, T8 freeze. Gate 4 not met at 768 (4.47%). Ready for final AMI.
+- 2026-11-29 07:10 ET — Q6 T1 done: V − C at 2048 replicated (−0.250 ms, 2σ 0.056, n=5; `73f246f`). T2 (8192 validation) started 07:03 ET.

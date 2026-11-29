@@ -77,3 +77,8 @@
 - Done: **T3** C 8192 retried once: the hang reproduces (collectives op 63 on 3/4 ranks, bucket `_tp0_bk6`); device recovered by driver reload; B@768 check OK.
 - Cleanup (pre-approved): `/tmp` compile dirs + mutant raw outputs, 31 GB. Side effect: deleting `/tmp/nxd_model` made T1's runs exit 1 after their reports were written (timing unaffected).
 - Device idle; tree clean; everything pushed. Ready for the final AMI.
+
+## 2026-11-29 (Sun, 15:30 ET) — Q7 done (CPU only)
+- Done: **T1** bucket invariance from existing captures: XLA and B bit-identical across 2048/4096/8192 (their 768 builds differ only past position 512, where the bucket is 768 vs 1024); C and V differ at 96–98% of positions between any two lengths and drift identically → the length dependence is the shared attention kernel, not V's collectives. C vs V at 4096 differ on 2/64 prompts (not bit-identical, as SUPPLEMENT had said).
+- Done: **T2** SUPPLEMENT fixed + "Corrections to frozen files" table; **T3** `results/final/NUMBERS_SUPP.md`.
+- Device idle (no device jobs in Q7); tree clean; everything pushed. Ready for the final AMI.

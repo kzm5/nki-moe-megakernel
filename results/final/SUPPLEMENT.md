@@ -109,3 +109,5 @@ Corrections to this file's own Q6 text (not frozen; edited in place in Q7): "C a
 ## Wrap-up
 
 T1 replicated; T2 XLA and B pass, V fails (`worst_pos`); T3 the hang reproduces. Frozen files under `results/final/` other than this one are unchanged. Disk cleanup (pre-approved): 31 GB, all items in `~/runs/deletions.log`.
+
+Q7 (Nov 29, CPU only): bucket-invariance table added; this file's Q6 C = V at 4096 claim corrected; corrections to frozen files listed above; number sources in `NUMBERS_SUPP.md`. No compiles, device jobs or deletions. Frozen files unchanged.

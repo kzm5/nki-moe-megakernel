@@ -28,3 +28,4 @@
 - 2026-11-29 07:10 ET — Q6 T1 done: V − C at 2048 replicated (−0.250 ms, 2σ 0.056, n=5; `73f246f`). T2 (8192 validation) started 07:03 ET.
 - 2026-11-29 09:25 ET — Q6 T2 done: 8192 v1.1 XLA PASS, B PASS, V FAIL (worst_pos, 2 gross positions). T3 (C 8192 retry) running.
 - 2026-11-29 10:15 ET — Q6 done: T1 replicated, T2 V fails v1.1 at 8192 (XLA/B pass), T3 C 8192 hang reproduces. Device idle. Ready for final AMI.
+- 2026-11-29 15:30 ET — Q7 done (CPU only): bucket-invariance table, SUPPLEMENT corrections, NUMBERS_SUPP. Device idle. Ready for final AMI.

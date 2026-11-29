@@ -64,6 +64,19 @@ Updated: 2026-11-23 16:10 ET. **Q3 done** (all tasks; `SUMMARY_Q3.md`), ahead of
 - A runtime-forced early hand-back is resumed with a neutral message and the deadline is extended by the idle time; active and wall time are reported for every run (Kevin, Nov 20).
 - Disk 99 GB free on Nov 20 10:50 ET (validator dirs ~4.2 GB each, 112 GB total; compile cache 72 GB, active). Enough for A2/C2; pre-sharding the final-bench candidates (59 GB each) would need deletions — not planned.
 
+# Q6 queue state (queue: `docs/queues/Q6.md`, read-only; Nov 28–30)
+
+Updated: 2026-11-28 22:30 ET. Deadlines (ET): no new device job after Sun Nov 30 15:00; pushed and idle by 18:00. Results → `results/final/SUPPLEMENT.md` (post-freeze supplementary); `results/final/` frozen otherwise.
+
+## Tasks
+| Task | Status | Paths |
+|---|---|---|
+| Start of session | done Nov 28 22:30 | FINDINGS "Q6 state on start"; CLAUDE.md reading list → Q6 |
+| T1 V vs C at 2048, n=5 | running (started 22:30) | `tools/q6_t1.sh`, log `~/runs/p1/bench_q6_t1.log` |
+| T2 validate 8192 builds (5 h box) | pending | |
+| T3 retry C at 8192 (2 h box, last) | pending | |
+| Wrap-up | pending | |
+
 # Q4Q5 queue state (queue: `docs/queues/Q4Q5.md`, read-only; Nov 24–29)
 
 Updated: 2026-11-28 03:40 ET. **Q4, Q4b and Q5 done; results frozen; ready for the final AMI.** **Q4 done** (T4 at 4096 not run: needs a deletion). Deletions approved and done Nov 26 (52.3 GB). Q4b added by Kevin (Nov 24, `1bead66`): runs before Q5 (Q5 starts by Fri Nov 27 12:00). T6 stopped at its first load (aborted, no data). Deadlines (ET): Q4 Thu Nov 26 12:00; Q5 Sun Nov 29 18:00. trn3 day shelved (Kevin, Nov 23; queue `f6176a8`): no T1 merge deadline, no trn3 work.

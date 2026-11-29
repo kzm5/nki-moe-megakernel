@@ -2,6 +2,14 @@
 
 Queue: [`docs/queues/Q1Q2.md`](../../docs/queues/Q1Q2.md). State: [`QUEUE_STATE.md`](QUEUE_STATE.md). Ledger: `~/runs/ledger.jsonl` → [`ledger.jsonl`](ledger.jsonl). Times ET unless marked UTC. Q3 (Nov 19–27, [`docs/queues/Q3.md`](../../docs/queues/Q3.md)): newest Q3 entries directly below.
 
+## 2026-11-28 22:30 ET — Q6 state on start (Measured)
+
+- Commit `64af947` (`phase0/trn2-setup`, in sync with `mine`); queue `docs/queues/Q6.md`; CLAUDE.md reading list → Q6.
+- No job running at start (no neuron processes; `neuron-ls` shows the device, LNC=2).
+- Free disk 14 GB of 678 (99% used); `/tmp` 11 GB, `~/runs/p1/val/` 124 GB (pre-approved cleanup candidates).
+- Builds present: 2048 B/C/V (`traced_libmoe_…_s2048_greedy_sweep`, `traced_nki_…_s2048_greedy_sweep`, `traced_V_q3final_s2048`); 8192 B/C/V (`…_s8192_greedy_sweep`, `traced_V_q3final_s8192`); no XLA 8192 build.
+- T1 started 22:30 ET (`tools/q6_t1.sh` → `bench_q4.sh q6_t1 2048 5 B C V`).
+
 ## 2026-11-27 00:55 → 2026-11-28 03:30 ET — Q5 T6 final interleaved session, T7 figures, T8 freeze (Measured)
 
 **T6** (`tools/q5_t6.sh` → `tools/bench_q4.sh q5_t6`): one session, one order per round (A B C E Eh V at 768 n=5, then B C V Eh at 2048 and 4096 n=3); 54 runs, all `EXIT_STATUS=0`, Nov 27 00:55 ET → Nov 28 03:01 ET; stats `results/phase1/bench_q5_t6.json`. **This table supersedes all earlier timing numbers** (8192 from Q4b T10).

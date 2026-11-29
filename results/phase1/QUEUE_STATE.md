@@ -66,15 +66,15 @@ Updated: 2026-11-23 16:10 ET. **Q3 done** (all tasks; `SUMMARY_Q3.md`), ahead of
 
 # Q7 queue state (queue: `docs/queues/Q7.md`, read-only; Nov 29–30)
 
-Updated: 2026-11-29 14:50 ET. CPU and analysis only (no compiles, no device jobs). Deadline: everything pushed by Sun Nov 30 21:00 ET. Frozen files under `results/final/` stay untouched; outputs go to `SUPPLEMENT.md`, `bucket_invariance.csv`, `NUMBERS_SUPP.md`.
+Updated: 2026-11-29 15:25 ET. CPU and analysis only (no compiles, no device jobs). Deadline: everything pushed by Sun Nov 30 21:00 ET. Frozen files under `results/final/` stay untouched; outputs go to `SUPPLEMENT.md`, `bucket_invariance.csv`, `NUMBERS_SUPP.md`.
 
 ## Tasks
 | Task | Status | Paths |
 |---|---|---|
 | Start of session | done Nov 29 14:45: no job running, device idle; CLAUDE.md reading list → Q7 | – |
-| T1 bucket-invariance table | running | `tools/q7_t1.sh`, `results/phase1/q7_t1/` |
-| T2 fix SUPPLEMENT.md | pending | `results/final/SUPPLEMENT.md` |
-| T3 NUMBERS_SUPP.md | pending | `results/final/NUMBERS_SUPP.md` |
+| T1 bucket-invariance table | done Nov 29 15:20: XLA, B invariant 2048/4096/8192 (768 differs past pos 512: bucket 768 vs 1024); C, V differ at 96–98% of positions between any two lengths and drift identically; C ≠ V at 4096 on 2/64 prompts (not bit-identical) | `tools/q7_t1{.sh,_table.py,_firstdiff.py}`, `results/phase1/q7_t1/`, `results/final/bucket_invariance.csv`, SUPPLEMENT Q7 T1 |
+| T2 fix SUPPLEMENT.md | done Nov 29 15:20: C = V at 4096 sentence replaced; XLA/B invariance narrowed; corrections table (8 frozen statements) + which version to cite | `results/final/SUPPLEMENT.md` |
+| T3 NUMBERS_SUPP.md | done Nov 29 15:20: all 10 listed items sourced | `results/final/NUMBERS_SUPP.md` |
 | Wrap-up | pending | – |
 
 # Q6 queue state (queue: `docs/queues/Q6.md`, read-only; Nov 28–30)

@@ -2,6 +2,16 @@
 
 Queue: [`docs/queues/Q1Q2.md`](../../docs/queues/Q1Q2.md). State: [`QUEUE_STATE.md`](QUEUE_STATE.md). Ledger: `~/runs/ledger.jsonl` → [`ledger.jsonl`](ledger.jsonl). Times ET unless marked UTC. Q3 (Nov 19–27, [`docs/queues/Q3.md`](../../docs/queues/Q3.md)): newest Q3 entries directly below.
 
+## 2026-11-29 14:45 → 15:20 ET — Q7 T1: bucket invariance from existing captures (Measured, CPU only)
+
+`tools/q7_t1.sh` (r2r_compare on 25 pairs of teacher-forced captures, positions < 768) → `results/phase1/q7_t1/`, `results/final/bucket_invariance.csv`; SUPPLEMENT "Q7 T1". Ledger `p1_q7_t1_bucket_invariance_20261129` (the first run of the 3 B@768 pairs failed on an unexpanded `~` in the script; fixed and rerun).
+- XLA and B: 2048 = 4096 = 8192 bit-identical; 768 vs longer differ on 14/64 prompts, only from the first step past position 512 (the 768 build's 768 bucket vs the others' 1024; NxDI `generate_buckets`). Mean KL 2.7–2.9e-4.
+- C and V: 96–98% of positions differ between any two lengths (64/64 prompts, mean KL 1.6–1.9e-3, 70–94 top-1 changes); C's and V's cross-length drift is identical except on the 4 prompts where C ≠ V.
+- C vs V at the same length: 768 2/64 prompts (p44, p57), 2048 bit-identical, **4096 2/64 (p00, p03)**, KL ≤ 1e-5, 0 top-1 changes. SUPPLEMENT's Q6 claim "C and V at 4096 bit-identical (Q4 T5)" was wrong (Q4 T5 was 768); corrected there. The 4096 KL-ratio gap (0.9173 vs 0.9141) is entirely p00 + p03.
+- Reading: the length dependence is the shared megakernel attention (Hypothesis on mechanism: attends over the whole compiled-length cache), not V's collectives; XLA/B depend on the bucket used, not the compiled length.
+- XLA capture vs production at 768: 8/64 prompts (p48–p56), max KL 0.22, as in Q1.
+- RESEARCH_PLAN mirror (rev 71) checked against these results: no discrepancy (it states C = V at 768/2048 only, and "every build shifts slightly between 768 and the longer buckets").
+
 ## 2026-11-29 09:07 → 09:57 ET — Q6 T3: C at 8192 retried once — the hang reproduces (Measured)
 
 `p1_q6_t3_C_s8192` (fail): warmup done 14:31:13 UTC, first runtime error 14:37:05, process exited by itself 14:38:36 (watchdog not triggered). Stopped in TKG bucket `_tp0_bk6` during the benchmark's timed loop (Nov 26: `_tp0_bk4`, benchmark warm-up generate). Same signature: 3/4 ranks "Suspected hang in collectives operation 63 … Only got collectives START", 4th rank after collectives op 0; then 30 s exec timeouts, `NRT_EXEC_HW_ERR_COLLECTIVES` ×4, `DMA_ABORT` ×1. No driver errors in `dmesg`. Runtime log level default (unset). Driver reloaded as a precaution; B@768 check `p1_q6_t3check_B_s768_r1` 10.497 ms. Logs + collectives core dump: `results/phase1/q6_t3/`. No diagnosis or fix (per queue).

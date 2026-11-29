@@ -9,6 +9,10 @@ Queue: [`docs/queues/Q1Q2.md`](../../docs/queues/Q1Q2.md). State: [`QUEUE_STATE.
 - Free disk 14 GB of 678 (99% used); `/tmp` 11 GB, `~/runs/p1/val/` 124 GB (pre-approved cleanup candidates).
 - Builds present: 2048 B/C/V (`traced_libmoe_…_s2048_greedy_sweep`, `traced_nki_…_s2048_greedy_sweep`, `traced_V_q3final_s2048`); 8192 B/C/V (`…_s8192_greedy_sweep`, `traced_V_q3final_s8192`); no XLA 8192 build.
 - T1 started 22:30 ET (`tools/q6_t1.sh` → `bench_q4.sh q6_t1 2048 5 B C V`).
+- Cleanup (pre-approved, `~/runs/deletions.log`): step 1 removed 467 compile workdirs under `/tmp` (`nki_*`, `nxd_model`, 10 GB); step 2 removed raw outputs of mutants m1–m4 (21 GB; reports committed in `reports_v10/`, `reports_v11/`). Free disk 14 → 45 GB.
+- **Side effect (Measured):** `main.py` reads HLOs from `/tmp/nxd_model` (left by the last compile) after the benchmark, to compute the competition score's NKI FLOP ratio. With it gone, skip-compile bench runs end `EXIT_STATUS=1` (`find_hlos` FileNotFoundError) *after* `benchmark_report.json` is written: TKG timing and the ledger row (status ok) are unaffected; only the unused score CSV is missing. The directory comes back with T2's XLA 8192 compile.
+- T3 watchdog: run logs have no per-step output (stdout block-buffered via `tee`; a healthy 2048 run takes ~18 min from warmup to exit), so a stuck decode step is detected by the runtime's own 30 s exec-timeout errors: hang = no exit 20 min after the first runtime error, or 45 min after warmup without errors. T3 runs with `PYTHONUNBUFFERED=1` so markers land in order.
+
 
 ## 2026-11-27 00:55 → 2026-11-28 03:30 ET — Q5 T6 final interleaved session, T7 figures, T8 freeze (Measured)
 

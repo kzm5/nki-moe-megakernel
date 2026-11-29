@@ -9,7 +9,8 @@ C=$WT/q1q2/results/phase1/corpus/corpus.json
 PY=~/venv-neuron-229/bin/python
 COMMON=(--on-device-sampling --top-k 1 --do-sample '' --output-logits)
 L=~/runs/p1/q6_chain.log
-WATCH_S=${WATCH_S:-1200}   # no decode progress this long after warmup = hang
+WATCH_S=${WATCH_S:-1200}   # no exit this long after the first runtime error = hang
+NOERR_S=${NOERR_S:-2700}   # no exit this long after warmup = hang
 LOAD_S=${LOAD_S:-9000}     # no warmup this long after start = load failure
 log() { echo "$(date -u +%FT%TZ) $*" >> $L; }
 warm() { for f in $Q/hf_model/model-*.safetensors; do dd if=$f of=/dev/null bs=16M 2>/dev/null; done; }
@@ -47,17 +48,19 @@ t3() {
     echo "NEURON_RT_LOG_LEVEL=${NEURON_RT_LOG_LEVEL:-unset (runtime default)}" > $R/rt_log_level.txt
     sudo dmesg > $R/dmesg_before.txt
     sudo dmesg -w > $R/dmesg_w.txt 2>&1 9>&- & dpid=$!
-    df -h / | tail -1 >> $L; log "start $name (watchdog ${WATCH_S}s after warmup)"
-    MK_DIR=$WT/q1q2 setsid bash ~/runs/run_job.sh $name $Q/traced_nki_trn2_229_s8192_greedy_sweep --enable-nki \
+    df -h / | tail -1 >> $L; log "start $name (watchdog ${WATCH_S}s after first runtime error, ${NOERR_S}s after warmup)"
+    MK_DIR=$WT/q1q2 PYTHONUNBUFFERED=1 setsid bash ~/runs/run_job.sh $name $Q/traced_nki_trn2_229_s8192_greedy_sweep --enable-nki \
       --seq-len 8192 "${COMMON[@]}" --skip-compile > /dev/null 2>&1 9>&- & jpid=$!
-    # progress markers after warmup: first generate done ("Beginning benchmark sampling"), then exit
-    t0=$(date +%s); tw=""; tb=""; verdict=""
+    # stdout is block-buffered and has no per-step output; a stuck step shows as the runtime's
+    # 30 s exec-timeout errors (stderr). Hang = no exit WATCH_S after the first runtime error,
+    # or no exit NOERR_S after warmup (healthy 2048 run: ~18 min warmup -> exit).
+    t0=$(date +%s); tw=""; te=""; verdict=""
     while kill -0 $jpid 2>/dev/null; do
       sleep 30; now=$(date +%s)
       if [ -z "$tw" ] && grep -q "Warmup completed" ~/runs/$name.log; then tw=$now; log "$name warmup done at +$((now - t0))s"; fi
-      if [ -z "$tb" ] && grep -q "Beginning benchmark sampling" ~/runs/$name.log; then tb=$now; log "$name first generate done at +$((now - t0))s"; fi
-      last=${tb:-$tw}
-      if [ -n "$last" ] && [ $((now - last)) -ge $WATCH_S ]; then verdict=hang; break; fi
+      if [ -z "$te" ] && grep -q -E "FATAL-RT|ERROR +TDRV|NRT_EXEC_HW_ERR" ~/runs/$name.log; then te=$now; log "$name first runtime error at +$((now - t0))s"; fi
+      if [ -n "$te" ] && [ $((now - te)) -ge $WATCH_S ]; then verdict=hang; break; fi
+      if [ -n "$tw" ] && [ $((now - tw)) -ge $NOERR_S ]; then verdict=hang_noexit; break; fi
       if [ -z "$tw" ] && [ $((now - t0)) -ge $LOAD_S ]; then verdict=load_timeout; break; fi
     done
     if [ -n "$verdict" ]; then

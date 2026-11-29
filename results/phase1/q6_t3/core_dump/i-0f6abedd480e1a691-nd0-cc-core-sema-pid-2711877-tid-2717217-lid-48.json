@@ -1,0 +1,12 @@
+{
+	"top_sp0_semaphores": {
+		"semaphore-1": 1,
+		"semaphore-8": 131072
+	},
+	"top_sp1_semaphores": {
+	},
+	"top_sp2_semaphores": {
+	},
+	"top_sp3_semaphores": {
+	}
+}

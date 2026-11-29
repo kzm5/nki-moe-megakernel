@@ -70,3 +70,10 @@
 - Done: T7 (`results/final/TABLES.md`, 3 figures + 6 tables with CSVs) and T8 (`SUMMARY_FINAL.md`, `NUMBERS.md` with 82 sourced numbers, RESUME, transcripts).
 - Plan discrepancies recorded in FINDINGS (fusion is worth −0.26 to −0.40 ms at every length, contrary to the Phase 0 headline; C − B at 2048 is 4.89%, not 5.23%).
 - Device idle; tree clean; everything pushed. Ready for the final AMI.
+
+## 2026-11-29 (Sun, 10:15 ET) — Q6 done
+- Done: **T1** V vs C at 2048 replicated: V − C −0.250 ms (2σ 0.056, n=5, every round negative); B 10.935, C 10.363, V 10.113 ms. Took 8.6 h (runs ~35 min each), not ~3 h.
+- Done: **T2** v1.1 at 8192 (positions < 768): XLA, B PASS (bit-identical to their 4096 builds); **V FAIL** on `worst_pos` (2 gross positions). V's outputs change with bucket length at every length (2048 vs 4096 differ at 98% of positions too).
+- Done: **T3** C 8192 retried once: the hang reproduces (collectives op 63 on 3/4 ranks, bucket `_tp0_bk6`); device recovered by driver reload; B@768 check OK.
+- Cleanup (pre-approved): `/tmp` compile dirs + mutant raw outputs, 31 GB. Side effect: deleting `/tmp/nxd_model` made T1's runs exit 1 after their reports were written (timing unaffected).
+- Device idle; tree clean; everything pushed. Ready for the final AMI.

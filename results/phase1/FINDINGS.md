@@ -2,6 +2,10 @@
 
 Queue: [`docs/queues/Q1Q2.md`](../../docs/queues/Q1Q2.md). State: [`QUEUE_STATE.md`](QUEUE_STATE.md). Ledger: `~/runs/ledger.jsonl` → [`ledger.jsonl`](ledger.jsonl). Times ET unless marked UTC. Q3 (Nov 19–27, [`docs/queues/Q3.md`](../../docs/queues/Q3.md)): newest Q3 entries directly below.
 
+## 2026-11-29 09:07 → 09:57 ET — Q6 T3: C at 8192 retried once — the hang reproduces (Measured)
+
+`p1_q6_t3_C_s8192` (fail): warmup done 14:31:13 UTC, first runtime error 14:37:05, process exited by itself 14:38:36 (watchdog not triggered). Stopped in TKG bucket `_tp0_bk6` during the benchmark's timed loop (Nov 26: `_tp0_bk4`, benchmark warm-up generate). Same signature: 3/4 ranks "Suspected hang in collectives operation 63 … Only got collectives START", 4th rank after collectives op 0; then 30 s exec timeouts, `NRT_EXEC_HW_ERR_COLLECTIVES` ×4, `DMA_ABORT` ×1. No driver errors in `dmesg`. Runtime log level default (unset). Driver reloaded as a precaution; B@768 check `p1_q6_t3check_B_s768_r1` 10.497 ms. Logs + collectives core dump: `results/phase1/q6_t3/`. No diagnosis or fix (per queue).
+
 ## 2026-11-29 07:03 → 09:05 ET — Q6 T2: v1.1 at 8192 — XLA, B pass; V fails worst_pos (Measured)
 
 Runs `p1_q6_t2_{xla,B,V}_s8192` (all `EXIT_STATUS=0`; XLA compile + capture 82 min, B 18 min, V 12 min). XLA PASS (KL 2.2588e-3), B PASS (ratio 0.856), **V FAIL: `worst_pos` 2 gross positions** (p40/87, p42/93; max KL 0.961; ratio 0.988; ppl 8.3873; all other rows pass). XLA and B 8192 captures are bit-identical to their 4096 captures; V differs from V 4096 at 96% of positions (76 top-1 changes), and V 2048 vs V 4096 already at 98% (94): the megakernel's numerics vary with bucket length (Hypothesis: attention reduction order depends on tile count). Positions < 768 only. `results/phase1/q6_t2_s8192/`, `results/final/SUPPLEMENT.md` T2.

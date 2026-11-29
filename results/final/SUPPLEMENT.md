@@ -39,3 +39,22 @@ Rounds (this session): B 10.893 / 10.945 / 10.941 / 10.940 / 10.958; C 10.327 / 
 - **XLA and B are bit-identical between their 4096 and 8192 builds** (7,264/7,264 positions, max |Δlogit| 0). **V is not bucket-invariant at any length:** V 4096 vs V 8192 differ at 6,958 positions (76 top-1 changes, mean KL between them 1.7e-3), and V 2048 vs V 4096 already differ at 7,127 (94 top-1 changes, 1.9e-3). The 8192 failure is that bucket-to-bucket variation crossing the gross-position threshold on 2 positions, not a new kind of failure (`r2r_*.json` in the reports dir).
 - Hypothesis (untested): the megakernel attention's KV reduction order depends on the bucket length (tile count over the cache), while XLA and the library path reduce the padded cache in a length-independent order. C and V at 4096 were bit-identical (Q4 T5), so this is the attention kernel, not V's collectives.
 - Limits: positions < 768 only; one capture per build. V's frozen 8192 timing (10.313 ms) is from a build that does not pass v1.1; cite it with this caveat.
+
+## T3 — C at 8192, one retry: the hang reproduces (Measured)
+
+`tools/q6_chain.sh t3`, Nov 29 14:07–14:57 UTC (50 min of the 2 h box). C = `traced_nki_trn2_229_s8192_greedy_sweep` (unmodified, `--enable-nki --skip-compile`, same flags as the bench harness, plus `PYTHONUNBUFFERED=1` so log markers land in order). Runtime log level: `NEURON_RT_LOG_LEVEL` unset (runtime default). `dmesg -w` captured for the whole run. Watchdog: kill if no exit 20 min after the first runtime error (the runtime reports a stuck step after its 30 s exec timeout; the logs have no per-step output) or 45 min after warmup. Run id `p1_q6_t3_C_s8192` (status fail); device check `p1_q6_t3check_B_s768_r1`. Logs, the runtime's collectives core dump and the Neuron lines of `dmesg`: [`results/phase1/q6_t3/`](../phase1/q6_t3/).
+
+**Reading: reproduces.** Timeline (UTC): start 14:07:47 → weights loaded 14:30:53 → warmup done 14:31:13 → benchmark started → first runtime error 14:37:05 → process exited by itself 14:38:36 (`EXIT_STATUS=1`, `RuntimeError: Failed to execute the model status=1200`). The watchdog did not need to kill it.
+
+Where it stopped:
+- In the token-generation graph, bucket `_tp0_bk6` (`model.MODULE_3bb1a795…+dc551b1f.neff`), inside the benchmark's timed loop (`benchmark.py:479`), so at least the benchmark's warm-up generate (a full prompt + decode) completed first. The Nov 26 hang stopped in `_tp0_bk4`, in the benchmark's warm-up generate (`benchmark.py:469`), ~2 min after warmup.
+- Same signature both times: on 3 of 4 ranks "missing collectives status … Suspected hang in collectives operation 63 (OP:1, STREAM:0). Only got collectives START notification"; on the 4th (NC 4 here, NC 0 on Nov 26) "hang after successful execution of collectives operation 0 … Likely not a collectives issue". Then `execution timeout (30000 ms)`, `FATAL-RT-UNDEFINED-STATE` on all four, `NRT_EXEC_HW_ERR_COLLECTIVES` ×4 and `NRT_EXEC_HW_ERR_DMA_ABORT` ×1.
+- `dmesg`: no driver-level errors; only the runtime's own messages (mirrored) and the normal core claim / reset / HBM scrub / release lines.
+
+Recovery: no process held the device after exit; `sudo rmmod neuron && sudo modprobe neuron` (rc 0, 14:39:41), done as a precaution (whether the device was wedged this time was not tested first). **Device check: B@768 n=1 ran normally, TKG p50 10.497 ms** (frozen B@768 10.522 ± 0.030).
+
+- Limits: two attempts in total (Nov 26 and this one), both failed; the stop point differs (bucket index and benchmark phase), so the hang is reproducible but not at a fixed step. Not diagnosed; no kernel changes, no fix (per the queue). The frozen Hypothesis (C's per-layer SB2SB all-reduce collectives at this build; V, which replaces them, runs) is consistent with the "collectives operation 63" signature but is not tested.
+
+## Wrap-up
+
+T1 replicated; T2 XLA and B pass, V fails (`worst_pos`); T3 the hang reproduces. Frozen files under `results/final/` other than this one are unchanged. Disk cleanup (pre-approved): 31 GB, all items in `~/runs/deletions.log`.

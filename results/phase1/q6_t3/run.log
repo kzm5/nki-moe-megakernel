@@ -1,0 +1,493 @@
+CMD: python main.py --model qwen3_moe --mode evaluate_single --platform-target trn2 --model-path ~/qwen-30b-a3b/hf_model --compiled-model-path /home/ubuntu/qwen-30b-a3b/traced_nki_trn2_229_s8192_greedy_sweep --tp-degree 4 --logical-nc-config 2 --enable-nki --seq-len 8192 --on-device-sampling --top-k 1 --do-sample  --output-logits --skip-compile
+/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed/modules/moe/blockwise.py:100: DeprecationWarning: torch_neuronx.nki_jit is deprecated, use nki.jit instead.
+  component, error = import_nki(config)
+/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed/modules/moe/blockwise.py:102: UserWarning: Warning: Failed to import blockwise_mm_baseline_shard_hidden: No module named 'neuronxcc.nki._private.blockwise_mm'
+  warnings.warn(f"Warning: {error}")
+/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed/modules/moe/blockwise.py:102: UserWarning: Warning: Failed to import blockwise_mm_bwd: No module named 'neuronxcc.nki._private.blockwise_mm_bwd'
+  warnings.warn(f"Warning: {error}")
+/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed/modules/moe/blockwise.py:102: UserWarning: Warning: Failed to import blockwise_mm_bwd_baseline_shard_hidden: No module named 'neuronxcc.nki._private.blockwise_mm_bwd'
+  warnings.warn(f"Warning: {error}")
+/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/utils/constants.py:1: DeprecationWarning: torch_neuronx.nki_jit is deprecated, use nki.jit instead.
+  from neuronx_distributed_inference.models.dbrx.modeling_dbrx import NeuronDbrxForCausalLM
+/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/utils/constants.py:6: DeprecationWarning: torch_neuronx.nki_jit is deprecated, use nki.jit instead.
+  from neuronx_distributed_inference.models.mixtral.modeling_mixtral import NeuronMixtralForCausalLM
+/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/utils/constants.py:14: DeprecationWarning: torch_neuronx.nki_jit is deprecated, use nki.jit instead.
+  from neuronx_distributed_inference.models.qwen3_moe.modeling_qwen3_moe import NeuronQwen3MoeForCausalLM
+/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/utils/accuracy.py:38: UserWarning: Intel extension for pytorch not found. For faster CPU references install `intel-extension-for-pytorch`.
+  warnings.warn(
+Loading megakernels.qwen3_moe.qwen_with_megakernel (NKI megakernel)
+Loading inference configs...
+WARNING:root:NeuronConfig init: Unexpected keyword arguments: {'mode': 'evaluate_single', 'qwen': 'qwen', 'model': 'qwen3_moe', 'enable_nki': True, 'base_latency': 526.15, 'base_throughput': 134.61, 'model_path': '/home/ubuntu/qwen-30b-a3b/hf_model', 'compiled_model_path': '/home/ubuntu/qwen-30b-a3b/traced_nki_trn2_229_s8192_greedy_sweep', 'benchmark': False, 'divergence_difference_tol': 0.001, 'tol_map': '{None: (1e-5, 0.05), 1000: (1e-5, 0.03), 50: (1e-5, 0.03), 5: (1e-5, 0.03)}', 'prompts': ['I believe the meaning of life is'], 'top_k': 1, 'top_p': 0.95, 'temperature': 0.6, 'do_sample': False, 'dynamic': False, 'pad_token_id': 2, 'top_k_kernel_enabled': False, 'platform_target': 'trn2', 'on_device_sampling': True, 'enable_torch_dist': False, 'is_chunked_prefill': False, 'enable_lora': False, 'enable_dynamic_multi_lora': False, 'max_loras': 1, 'max_lora_rank': 16, 'max_cpu_loras': 1, 'benchmark_report_path': 'benchmark_report.json', 'skip_compile': True, 'compile_only': False, 'compile_dry_run': False, 'hlo_debug': False, 'global_topk': 1}
+
+Loading model to Neuron...
+INFO:Neuron:Sharding weights on load...
+INFO:Neuron:Sharding weights for ranks: 0...3
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:638] > initializing tensor model parallel with size 4
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:639] > initializing pipeline model parallel with size 1
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:640] > initializing context model parallel with size 1
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:641] > initializing data parallel with size 1
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:642] > initializing world size to 4
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:387] [rank_0_pp-1_tp-1_dp-1_cp-1] Chosen Logic for replica groups ret_logic=<PG_Group_Logic.LOGIC1: (<function ascending_ring_PG_group at 0x7863f8bdfd80>, 'Ascending Ring PG Group')>
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:666] [rank_0_pp-1_tp-1_dp-1_cp-1] tp_groups: replica_groups.tp_groups=[[0, 1, 2, 3]]
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:667] [rank_0_pp-1_tp-1_dp-1_cp-1] dp_groups: replica_groups.dp_groups=[[0], [1], [2], [3]]
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:668] [rank_0_pp-1_tp-1_dp-1_cp-1] pp_groups: replica_groups.pp_groups=[[0], [1], [2], [3]]
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:669] [rank_0_pp-1_tp-1_dp-1_cp-1] cp_groups: replica_groups.cp_groups=[[0], [1], [2], [3]]
+[2026-11-29 14:08:21.290: I neuronx_distributed/parallel_layers/parallel_state.py:670] [rank_0_pp-1_tp-1_dp-1_cp-1] ep_model_groups: replica_groups.ep_model_groups=[[0], [1], [2], [3]]
+[2026-11-29 14:08:21.291: I neuronx_distributed/parallel_layers/parallel_state.py:671] [rank_0_pp-1_tp-1_dp-1_cp-1] ep_data_groups: replica_groups.ep_data_groups=[[0], [1], [2], [3]]
+/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed/trace/trace.py:642: UserWarning: Removing redundant keys from checkpoint: ['layers.3.self_attn.k_proj.weight', 'layers.3.self_attn.o_proj.weight', 'layers.3.self_attn.q_proj.weight', 'layers.3.self_attn.v_proj.weight', 'layers.4.self_attn.k_proj.weight', 'layers.4.self_attn.o_proj.weight', 'layers.4.self_attn.q_proj.weight', 'layers.4.self_attn.v_proj.weight', 'layers.5.self_attn.k_proj.weight', 'layers.5.self_attn.o_proj.weight', 'layers.5.self_attn.q_proj.weight', 'layers.5.self_attn.v_proj.weight', 'layers.10.self_attn.k_proj.weight', 'layers.10.self_attn.o_proj.weight', 'layers.10.self_attn.q_proj.weight', 'layers.10.self_attn.v_proj.weight', 'layers.11.self_attn.k_proj.weight', 'layers.11.self_attn.o_proj.weight', 'layers.11.self_attn.q_proj.weight', 'layers.11.self_attn.v_proj.weight', 'layers.12.self_attn.k_proj.weight', 'layers.12.self_attn.o_proj.weight', 'layers.12.self_attn.q_proj.weight', 'layers.12.self_attn.v_proj.weight', 'layers.0.self_attn.k_proj.weight', 'layers.0.self_attn.o_proj.weight', 'layers.0.self_attn.q_proj.weight', 'layers.0.self_attn.v_proj.weight', 'layers.1.self_attn.k_proj.weight', 'layers.1.self_attn.o_proj.weight', 'layers.1.self_attn.q_proj.weight', 'layers.1.self_attn.v_proj.weight', 'layers.2.self_attn.k_proj.weight', 'layers.2.self_attn.o_proj.weight', 'layers.2.self_attn.q_proj.weight', 'layers.2.self_attn.v_proj.weight', 'layers.19.self_attn.k_proj.weight', 'layers.19.self_attn.o_proj.weight', 'layers.19.self_attn.q_proj.weight', 'layers.19.self_attn.v_proj.weight', 'layers.20.self_attn.k_proj.weight', 'layers.20.self_attn.o_proj.weight', 'layers.20.self_attn.q_proj.weight', 'layers.20.self_attn.v_proj.weight', 'layers.21.self_attn.k_proj.weight', 'layers.21.self_attn.o_proj.weight', 'layers.21.self_attn.q_proj.weight', 'layers.21.self_attn.v_proj.weight', 'layers.26.self_attn.k_proj.weight', 'layers.26.self_attn.o_proj.weight', 'layers.26.self_attn.q_proj.weight', 'layers.26.self_attn.v_proj.weight', 'layers.27.self_attn.k_proj.weight', 'layers.27.self_attn.o_proj.weight', 'layers.27.self_attn.q_proj.weight', 'layers.27.self_attn.v_proj.weight', 'layers.28.self_attn.k_proj.weight', 'layers.28.self_attn.o_proj.weight', 'layers.28.self_attn.q_proj.weight', 'layers.28.self_attn.v_proj.weight', 'layers.22.self_attn.k_proj.weight', 'layers.22.self_attn.o_proj.weight', 'layers.22.self_attn.q_proj.weight', 'layers.22.self_attn.v_proj.weight', 'layers.23.self_attn.k_proj.weight', 'layers.23.self_attn.o_proj.weight', 'layers.23.self_attn.q_proj.weight', 'layers.23.self_attn.v_proj.weight', 'layers.24.self_attn.k_proj.weight', 'layers.24.self_attn.o_proj.weight', 'layers.24.self_attn.q_proj.weight', 'layers.24.self_attn.v_proj.weight', 'layers.25.self_attn.k_proj.weight', 'layers.25.self_attn.o_proj.weight', 'layers.25.self_attn.q_proj.weight', 'layers.25.self_attn.v_proj.weight', 'layers.32.self_attn.k_proj.weight', 'layers.32.self_attn.o_proj.weight', 'layers.32.self_attn.q_proj.weight', 'layers.32.self_attn.v_proj.weight', 'layers.33.self_attn.k_proj.weight', 'layers.33.self_attn.o_proj.weight', 'layers.33.self_attn.q_proj.weight', 'layers.33.self_attn.v_proj.weight', 'layers.34.self_attn.k_proj.weight', 'layers.34.self_attn.o_proj.weight', 'layers.34.self_attn.q_proj.weight', 'layers.34.self_attn.v_proj.weight', 'layers.35.self_attn.k_proj.weight', 'layers.35.self_attn.o_proj.weight', 'layers.35.self_attn.q_proj.weight', 'layers.35.self_attn.v_proj.weight', 'layers.36.self_attn.k_proj.weight', 'layers.36.self_attn.o_proj.weight', 'layers.36.self_attn.q_proj.weight', 'layers.36.self_attn.v_proj.weight', 'layers.37.self_attn.k_proj.weight', 'layers.37.self_attn.o_proj.weight', 'layers.37.self_attn.q_proj.weight', 'layers.37.self_attn.v_proj.weight', 'layers.13.self_attn.k_proj.weight', 'layers.13.self_attn.o_proj.weight', 'layers.13.self_attn.q_proj.weight', 'layers.13.self_attn.v_proj.weight', 'layers.14.self_attn.k_proj.weight', 'layers.14.self_attn.o_proj.weight', 'layers.14.self_attn.q_proj.weight', 'layers.14.self_attn.v_proj.weight', 'layers.15.self_attn.k_proj.weight', 'layers.15.self_attn.o_proj.weight', 'layers.15.self_attn.q_proj.weight', 'layers.15.self_attn.v_proj.weight', 'layers.42.self_attn.k_proj.weight', 'layers.42.self_attn.o_proj.weight', 'layers.42.self_attn.q_proj.weight', 'layers.42.self_attn.v_proj.weight', 'layers.43.self_attn.k_proj.weight', 'layers.43.self_attn.o_proj.weight', 'layers.43.self_attn.q_proj.weight', 'layers.43.self_attn.v_proj.weight', 'layers.44.self_attn.k_proj.weight', 'layers.44.self_attn.o_proj.weight', 'layers.44.self_attn.q_proj.weight', 'layers.44.self_attn.v_proj.weight', 'layers.29.self_attn.k_proj.weight', 'layers.29.self_attn.o_proj.weight', 'layers.29.self_attn.q_proj.weight', 'layers.29.self_attn.v_proj.weight', 'layers.30.self_attn.k_proj.weight', 'layers.30.self_attn.o_proj.weight', 'layers.30.self_attn.q_proj.weight', 'layers.30.self_attn.v_proj.weight', 'layers.31.self_attn.k_proj.weight', 'layers.31.self_attn.o_proj.weight', 'layers.31.self_attn.q_proj.weight', 'layers.31.self_attn.v_proj.weight', 'layers.45.self_attn.k_proj.weight', 'layers.45.self_attn.o_proj.weight', 'layers.45.self_attn.q_proj.weight', 'layers.45.self_attn.v_proj.weight', 'layers.46.self_attn.k_proj.weight', 'layers.46.self_attn.o_proj.weight', 'layers.46.self_attn.q_proj.weight', 'layers.46.self_attn.v_proj.weight', 'layers.47.self_attn.k_proj.weight', 'layers.47.self_attn.o_proj.weight', 'layers.47.self_attn.q_proj.weight', 'layers.47.self_attn.v_proj.weight', 'layers.6.self_attn.k_proj.weight', 'layers.6.self_attn.o_proj.weight', 'layers.6.self_attn.q_proj.weight', 'layers.6.self_attn.v_proj.weight', 'layers.7.self_attn.k_proj.weight', 'layers.7.self_attn.o_proj.weight', 'layers.7.self_attn.q_proj.weight', 'layers.7.self_attn.v_proj.weight', 'layers.8.self_attn.k_proj.weight', 'layers.8.self_attn.o_proj.weight', 'layers.8.self_attn.q_proj.weight', 'layers.8.self_attn.v_proj.weight', 'layers.9.self_attn.k_proj.weight', 'layers.9.self_attn.o_proj.weight', 'layers.9.self_attn.q_proj.weight', 'layers.9.self_attn.v_proj.weight', 'layers.38.self_attn.k_proj.weight', 'layers.38.self_attn.o_proj.weight', 'layers.38.self_attn.q_proj.weight', 'layers.38.self_attn.v_proj.weight', 'layers.39.self_attn.k_proj.weight', 'layers.39.self_attn.o_proj.weight', 'layers.39.self_attn.q_proj.weight', 'layers.39.self_attn.v_proj.weight', 'layers.40.self_attn.k_proj.weight', 'layers.40.self_attn.o_proj.weight', 'layers.40.self_attn.q_proj.weight', 'layers.40.self_attn.v_proj.weight', 'layers.41.self_attn.k_proj.weight', 'layers.41.self_attn.o_proj.weight', 'layers.41.self_attn.q_proj.weight', 'layers.41.self_attn.v_proj.weight', 'layers.16.self_attn.k_proj.weight', 'layers.16.self_attn.o_proj.weight', 'layers.16.self_attn.q_proj.weight', 'layers.16.self_attn.v_proj.weight', 'layers.17.self_attn.k_proj.weight', 'layers.17.self_attn.o_proj.weight', 'layers.17.self_attn.q_proj.weight', 'layers.17.self_attn.v_proj.weight', 'layers.18.self_attn.k_proj.weight', 'layers.18.self_attn.o_proj.weight', 'layers.18.self_attn.q_proj.weight', 'layers.18.self_attn.v_proj.weight']
+  warnings.warn(f"Removing redundant keys from checkpoint: {keys_to_delete}")
+INFO:Neuron:Done Sharding weights in 472.6364831379615
+INFO:Neuron:Finished weights loading in 1340.4597720940365 seconds
+INFO:Neuron:Warming up the model.
+2026-Nov-29 14:30:48.0689 2711877:2712285 [2] int nccl_net_ofi_create_plugin(nccl_net_ofi_plugin_t**):232 CCOM WARN NET/OFI Failed to initialize rdma protocol
+2026-Nov-29 14:30:48.0692 2711877:2712285 [2] int nccl_net_ofi_create_plugin(nccl_net_ofi_plugin_t**):376 CCOM WARN NET/OFI aws-ofi-nccl initialization failed
+2026-Nov-29 14:30:48.0694 2711877:2712285 [2] ncclResult_t nccl_net_ofi_init(ncclDebugLogger_t):78 CCOM WARN NET/OFI Initializing plugin failed
+2026-Nov-29 14:30:48.0697 2711877:2712285 [2] net_plugin.cc:97 CCOM WARN OFI plugin initNet() failed is EFA enabled?
+2026-Nov-29 14:30:57.265945 2711877:2712283  WARN   ENC:__rebuild_dataarrays_for_allreduce      [nec_dev 0] Falling back to intermediate buffer in HBMsbuf partition size: 2input partition elem: 8, output partition elem: 8, chunk size: 256  (this log repeats as INFO level)
+INFO:Neuron:Warmup completed in 10.515392780303955 seconds.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Beginning benchmark sampling
+2026-Nov-29 14:37:05.608332 2711877:2717215 ERROR  TDRV:exec_consume_topsp_cc_notifications     [ND 0][NC 6] Failed to receive MODEL_STOP notification from all TOPSPs (f).Have not received new notification in 31 seconds, CC perf data will not be available
+2026-Nov-29 14:37:05.608466 2711877:2717215 ERROR  TDRV:exec_consume_topsp_cc_notifications     (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 6] TOPSP 12 missing collectives status on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff. Suspected hang in collectives operation 63: (OP:1, STREAM:0). Only got collectives START notification.
+2026-Nov-29 14:37:05.608332 2711877:2717217 ERROR  TDRV:exec_consume_topsp_cc_notifications     [ND 0][NC 0] Failed to receive MODEL_STOP notification from all TOPSPs (f).Have not received new notification in 31 seconds, CC perf data will not be available
+2026-Nov-29 14:37:05.608649 2711877:2717217 ERROR  TDRV:exec_consume_topsp_cc_notifications     (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 0] TOPSP 0 missing collectives status on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff. Suspected hang in collectives operation 63: (OP:1, STREAM:0). Only got collectives START notification.
+2026-Nov-29 14:37:05.608332 2711877:2717216 ERROR  TDRV:exec_consume_topsp_cc_notifications     [ND 0][NC 2] Failed to receive MODEL_STOP notification from all TOPSPs (f).Have not received new notification in 31 seconds, CC perf data will not be available
+2026-Nov-29 14:37:05.608332 2711877:2717214 ERROR  TDRV:exec_consume_topsp_cc_notifications     [ND 0][NC 4] Failed to receive MODEL_STOP notification from all TOPSPs (f).Have not received new notification in 31 seconds, CC perf data will not be available
+2026-Nov-29 14:37:05.611239 2711877:2717216 ERROR  TDRV:exec_consume_topsp_cc_notifications     (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 2] TOPSP 4 missing collectives status on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff. Suspected hang in collectives operation 63: (OP:1, STREAM:0). Only got collectives START notification.
+2026-Nov-29 14:37:05.614162 2711877:2717214 ERROR  TDRV:exec_consume_topsp_cc_notifications     (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 4] TOPSP 8 missing collectives status on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff. Suspected hang after successful execution of collectives operation 0: (OP:0, STREAM:0). Likely not a collectives issue, check for hangs on instructions between collective operations.
+2026-Nov-29 14:37:11.690288 2711877:2717217 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 0] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+2026-Nov-29 14:37:11.695544 2711877:2717217 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 0] Instruction pointers [physical (neff)]: Tensor 0x429254680 (39129) Vector 0x428facb00 (7324) Scalar 0x5d8714c00 (2287) GPSIMD 0x42945bd40 (6522) Sync 0x429511000 (6621) 
+2026-Nov-29 14:37:11.699568 2711877:2717217 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 0] Semaphore values 3=243 4=2022 5=19473 6=6303 8=4 9=4 10=4 11=4 12=4 13=4 14=4 15=4 16=4 17=4 18=4 19=4 20=4 21=4 22=4 23=3 24=1359 26=704 27=704 28=704 29=704 30=704 31=704 32=688 33=688 34=688 35=688 36=688 37=688 38=688 39=688 40=688 41=688 42=1120 43=1120 44=1120 45=1120 46=1120 47=1120 48=1120 49=1120 50=1120 51=1120 52=1120 53=1120 54=1120 55=1104 56=1104 57=1104 58=64 59=64 60=64 61=48 62=48 63=48 64=48 65=48 66=48 67=48 68=48 69=48 70=48 71=48 72=48 73=48 74=144 75=144 76=144 77=144 78=144 79=144 80=128 
+2026-Nov-29 14:37:11.699831 2711877:2717217 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 0] Semaphore values 81=128 82=128 83=128 84=128 85=128 86=128 87=128 88=128 89=128 90=592 91=592 92=592 93=592 94=592 95=592 96=592 97=592 98=592 99=592 100=592 101=592 102=592 103=592 104=576 105=576 106=16 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+2026-Nov-29 14:37:12.028440 2711877:2717217 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 1] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+2026-Nov-29 14:37:12.033176 2711877:2717215 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 6] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+2026-Nov-29 14:37:12.367635 2711877:2717217 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 1] Instruction pointers [physical (neff)]: Tensor 0x428c2fe80 (37817) Vector 0x42899b580 (7750) Scalar 0x5d82e7c80 (1457) GPSIMD 0x428e3cb00 (6641) Sync 0x428ef6140 (6935) 
+2026-Nov-29 14:37:12.375305 2711877:2717217 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 1] Semaphore values 3=197 4=1319 5=18801 6=6721 8=4 9=4 10=4 11=4 12=4 13=4 14=4 15=4 16=4 17=4 18=4 19=4 20=4 21=4 22=4 23=3 24=1359 26=688 27=688 28=688 29=688 30=688 31=672 32=672 33=672 34=672 35=672 36=672 37=672 38=672 39=672 40=672 41=672 42=1120 43=1120 44=1120 45=1120 46=1120 47=1120 48=1120 49=1120 50=1120 51=1120 52=1120 53=1120 54=1120 55=1104 56=1104 57=1104 58=144 59=144 60=144 61=144 62=144 63=144 64=128 65=128 66=128 67=128 68=128 69=128 70=128 71=128 72=128 73=128 74=16 75=16 76=16 90=48 91=32 
+2026-Nov-29 14:37:12.371604 2711877:2717214 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 4] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+2026-Nov-29 14:37:12.375566 2711877:2717217 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 1] Semaphore values 92=32 93=32 94=32 95=32 96=32 97=32 98=32 99=32 100=32 101=32 102=32 103=32 104=32 105=32 106=592 107=592 108=592 109=592 110=592 111=592 112=592 113=592 114=592 115=592 116=592 117=592 118=592 119=592 120=576 121=576 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+2026-Nov-29 14:37:12.381508 2711877:2717214 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 4] Instruction pointers [physical (neff)]: Tensor 0x800428c64680 (39129) Vector 0x8004289bcb00 (7324) Scalar 0x8005d82f4c00 (2287) GPSIMD 0x800428e6bc00 (6517) Sync 0x800428f21000 (6621) 
+2026-Nov-29 14:37:12.381688 2711877:2717214 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 4] Semaphore values 3=243 4=2022 5=19473 6=6303 8=4 9=4 10=4 11=4 12=4 13=4 14=4 15=4 16=4 17=4 18=4 19=4 20=4 21=4 22=4 23=3 24=1357 26=704 27=704 28=704 29=704 30=704 31=704 32=688 33=688 34=688 35=688 36=688 37=688 38=688 39=688 40=688 41=688 42=1120 43=1120 44=1120 45=1120 46=1120 47=1120 48=1120 49=1120 50=1120 51=1120 52=1120 53=1120 54=1120 55=1104 56=1104 57=1104 58=64 59=64 60=64 61=48 62=48 63=48 64=48 65=48 66=48 67=48 68=48 69=48 70=48 71=48 72=48 73=48 74=144 75=144 76=144 77=144 78=144 79=144 80=128 
+2026-Nov-29 14:37:12.382031 2711877:2717214 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 4] Semaphore values 81=128 82=128 83=128 84=128 85=128 86=128 87=128 88=128 89=128 90=592 91=592 92=592 93=592 94=592 95=592 96=592 97=592 98=592 99=592 100=592 101=592 102=592 103=592 104=576 105=576 106=16 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+2026-Nov-29 14:37:12.375245 2711877:2717215 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 6] Instruction pointers [physical (neff)]: Tensor 0x804428c3c680 (39129) Vector 0x804428994b00 (7324) Scalar 0x8045d82f4c00 (2287) GPSIMD 0x804428e43d40 (6522) Sync 0x804428ef9000 (6621) 
+2026-Nov-29 14:37:12.384743 2711877:2717215 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 6] Semaphore values 3=243 4=2022 5=19473 6=6303 8=4 9=4 10=4 11=4 12=4 13=4 14=4 15=4 16=4 17=4 18=4 19=4 20=4 21=4 22=4 23=3 24=1359 26=704 27=704 28=704 29=704 30=704 31=704 32=688 33=688 34=688 35=688 36=688 37=688 38=688 39=688 40=688 41=688 42=1120 43=1120 44=1120 45=1120 46=1120 47=1120 48=1120 49=1120 50=1120 51=1120 52=1120 53=1120 54=1120 55=1104 56=1104 57=1104 58=64 59=64 60=64 61=48 62=48 63=48 64=48 65=48 66=48 67=48 68=48 69=48 70=48 71=48 72=48 73=48 74=144 75=144 76=144 77=144 78=144 79=144 80=128 
+2026-Nov-29 14:37:12.385078 2711877:2717215 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 6] Semaphore values 81=128 82=128 83=128 84=128 85=128 86=128 87=128 88=128 89=128 90=592 91=592 92=592 93=592 94=592 95=592 96=592 97=592 98=592 99=592 100=592 101=592 102=592 103=592 104=576 105=576 106=16 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+2026-Nov-29 14:37:12.384573 2711877:2717214 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 5] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+2026-Nov-29 14:37:12.387107 2711877:2717215 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 7] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+2026-Nov-29 14:37:12.395704 2711877:2717215 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 7] Instruction pointers [physical (neff)]: Tensor 0x804429247e80 (37817) Vector 0x804428fb3580 (7750) Scalar 0x8045d8727c80 (1457) GPSIMD 0x804429454b00 (6641) Sync 0x80442950e140 (6935) 
+2026-Nov-29 14:37:12.398153 2711877:2717215 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 7] Semaphore values 3=197 4=1319 5=18801 6=6721 8=4 9=4 10=4 11=4 12=4 13=4 14=4 15=4 16=4 17=4 18=4 19=4 20=4 21=4 22=4 23=3 24=1359 26=688 27=688 28=688 29=688 30=688 31=672 32=672 33=672 34=672 35=672 36=672 37=672 38=672 39=672 40=672 41=672 42=1120 43=1120 44=1120 45=1120 46=1120 47=1120 48=1120 49=1120 50=1120 51=1120 52=1120 53=1120 54=1120 55=1104 56=1104 57=1104 58=144 59=144 60=144 61=144 62=144 63=144 64=128 65=128 66=128 67=128 68=128 69=128 70=128 71=128 72=128 73=128 74=16 75=16 76=16 90=48 91=32 
+2026-Nov-29 14:37:12.398477 2711877:2717215 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 7] Semaphore values 92=32 93=32 94=32 95=32 96=32 97=32 98=32 99=32 100=32 101=32 102=32 103=32 104=32 105=32 106=592 107=592 108=592 109=592 110=592 111=592 112=592 113=592 114=592 115=592 116=592 117=592 118=592 119=592 120=576 121=576 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+2026-Nov-29 14:37:12.398882 2711877:2717215 ERROR  TDRV:exec_request_progress_one_step          [LNC 1] Failed to progress Neuron Core Exec State, error: 5
+2026-Nov-29 14:37:12.395416 2711877:2717217 ERROR  TDRV:exec_request_progress_one_step          [LNC 3] Failed to progress Neuron Core Exec State, error: 5
+2026-Nov-29 14:37:12.402977 2711877:2717217 ERROR  NMGR:tpb_xu_step                             Failed to progress exec state, Execution Unit[301] encountered fatal error [NRT_EXEC_HW_ERR_COLLECTIVES].
+2026-Nov-29 14:37:12.402391 2711877:2717215 ERROR  NMGR:tpb_xu_step                             Failed to progress exec state, Execution Unit[101] encountered fatal error [NRT_EXEC_HW_ERR_COLLECTIVES].
+2026-Nov-29 14:37:12.471289 2711877:2712286 ERROR  NMGR:kmgr_exec                               Failed to execute model: 10058, error: 1200
+2026-Nov-29 14:37:12.475384 2711877:2712286 ERROR   NRT:nrt_infodump                            Neuron runtime information - please include in any support request:
+2026-Nov-29 14:37:12.475454 2711877:2712286 ERROR   NRT:nrt_infodump                            ------------->8------------[ cut here ]------------>8-------------
+2026-Nov-29 14:37:12.475460 2711877:2712286 ERROR   NRT:nrt_infodump                            NRT version: 2.32.31.0 (0234f5ed2d8aa1bf537e2499c0f98834ea94ccbc)
+2026-Nov-29 14:37:12.475983 2711877:2712286 ERROR   NRT:nrt_infodump                            Embedded FW version: 1.22.0.0 (8d9f5a1c78551eb3823587d6bb9575f9011314da) loaded from "libnrtucode_extisa.so"
+2026-Nov-29 14:37:12.476004 2711877:2712286 ERROR   NRT:nrt_infodump                            CCOM version: 2.32.28.0- (compat 92)
+2026-Nov-29 14:37:12.476011 2711877:2712286 ERROR   NRT:nrt_infodump                            NCFW version: 2.32.7.0 (57f507416c18e8ea2f03cce342771283f3f50aa7)
+2026-Nov-29 14:37:12.476019 2711877:2712286 ERROR   NRT:nrt_infodump                            Instance ID: i-0f6abedd480e1a691
+2026-Nov-29 14:37:12.477104 2711877:2712286 ERROR   NRT:nrt_infodump                            Cluster ID: 14499700860324645533
+2026-Nov-29 14:37:12.471363 2711877:2712284 ERROR  NMGR:kmgr_exec                               Failed to execute model: 10060, error: 1200
+2026-Nov-29 14:37:12.477139 2711877:2712286 ERROR   NRT:nrt_infodump                            Kernel: Linux 6.17.0-1007-aws #7~24.04.1-Ubuntu SMP Thu Jan 22 21:04:49 UTC 2026
+2026-Nov-29 14:37:12.480751 2711877:2712286 ERROR   NRT:nrt_infodump                            Nodename: ip-172-31-136-137
+2026-Nov-29 14:37:12.485236 2711877:2712286 ERROR   NRT:nrt_infodump                            Driver version: 2.28.0.0
+
+2026-Nov-29 14:37:12.487651 2711877:2717214 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 5] Instruction pointers [physical (neff)]: Tensor 0x80042926dd40 (37684) Vector 0x800428fdb580 (7750) Scalar 0x8005d8727c80 (1457) GPSIMD 0x80042947c9c0 (6636) Sync 0x800429536140 (6935) 
+2026-Nov-29 14:37:12.488991 2711877:2712286 ERROR   NRT:nrt_infodump                            Failure: NRT_EXEC_HW_ERR_COLLECTIVES in nrt_execute()
+2026-Nov-29 14:37:12.745808 2711877:2717214 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 5] Semaphore values 3=197 4=1319 5=18737 6=6720 8=4 9=4 10=4 11=4 12=4 13=4 14=4 15=4 16=4 17=4 18=4 19=4 20=4 21=4 22=4 23=3 24=1357 25=1 26=688 27=688 28=672 29=672 30=672 31=672 32=672 33=672 34=672 35=672 36=672 37=672 38=672 39=672 40=672 41=672 42=1120 43=1120 44=1120 45=1120 46=1120 47=1120 48=1120 49=1120 50=1120 51=1120 52=1120 53=1120 54=1120 55=1104 56=1104 57=1104 58=144 59=144 60=144 61=144 62=144 63=144 64=128 65=128 66=128 67=128 68=128 69=128 70=128 71=128 72=128 73=128 74=16 75=16 76=16 90=48 
+2026-Nov-29 14:37:12.746159 2711877:2717214 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 5] Semaphore values 91=32 92=32 93=32 94=32 95=32 96=32 97=32 98=32 99=32 100=32 101=32 102=32 103=32 104=32 105=32 106=592 107=592 108=592 109=592 110=592 111=592 112=592 113=592 114=592 115=592 116=592 117=592 118=592 119=592 120=576 121=576 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+2026-Nov-29 14:37:12.745737 2711877:2717216 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 2] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+2026-Nov-29 14:37:12.749428 2711877:2717214 ERROR  TDRV:print_dma_abort_matrix                  Runtime DMA Abort Detected for Engines:
+----------------------------------------------------------------------------------------------------------
+|ND   |NC   |Engine  |Queue Idx |Queue               |TX Cause                 |RX Cause                 |
+----------------------------------------------------------------------------------------------------------
+|0    |5    |80      |0         |qActDynamicHW_0     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |80      |1         |qDVE0SpillReload0_0 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |80      |2         |qPooDynamic_0       |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |80      |3         |qPooSpillReload0_0  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |80      |4         |qSP0DynamicHW_0     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |80      |5         |qSP0SpillReload0_0  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |80      |6         |qSP0IO0_0           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |81      |0         |qActDynamicHW_1     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |81      |1         |qDVE0SpillReload0_1 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |81      |2         |qPooDynamic_1       |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |81      |3         |qPooSpillReload0_1  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |81      |4         |qSP0DynamicHW_1     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |81      |5         |qSP0SpillReload0_1  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |81      |6         |qSP0IO0_1           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |81      |14        |TPB_ENG:1           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |82      |0         |qActDynamicHW_2     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |82      |1         |qDVE0SpillReload0_2 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |82      |2         |qPooDynamic_2       |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |82      |3         |qPooSpillReload0_2  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |82      |4         |qSP0DynamicHW_2     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |82      |5         |qSP0SpillReload0_2  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |82      |6         |qSP0IO0_2           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |82      |14        |TPB_ENG:2           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |83      |0         |qActDynamicHW_3     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |83      |1         |qDVE0SpillReload0_3 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |83      |2         |qPooDynamic_3       |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |83      |3         |qPooSpillReload0_3  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |83      |4         |qSP0DynamicHW_3     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |83      |5         |qSP0SpillReload0_3  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |83      |6         |qSP0IO0_3           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |83      |14        |TPB_ENG:3           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |85      |0         |qActDynamicHW_5     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |85      |1         |qDVE0SpillReload0_5 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |85      |2         |qPooDynamic_5       |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |85      |3         |qPooSpillReload0_5  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |85      |4         |qSP0DynamicHW_5     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |85      |5         |qSP0SpillReload0_5  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |85      |6         |qSP0IO0_5           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |87      |0         |qActDynamicHW_7     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |87      |1         |qDVE0SpillReload0_7 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |87      |2         |qPooDynamic_7       |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |87      |3         |qPooSpillReload0_7  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |87      |4         |qSP0DynamicHW_7     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |87      |5         |qSP0SpillReload0_7  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |87      |6         |qSP0IO0_7           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |88      |0         |qActDynamicHW_8     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |88      |1         |qDVE0SpillReload0_8 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |88      |2         |qPooDynamic_8       |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |88      |3         |qPooSpillReload0_8  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |88      |4         |qSP0DynamicHW_8     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |88      |5         |qSP0SpillReload0_8  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |88      |6         |qSP0IO0_8           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |89      |0         |qActDynamicHW_9     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |89      |1         |qDVE0SpillReload0_9 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |89      |2         |qPooDynamic_9       |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |89      |3         |qPooSpillReload0_9  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |89      |4         |qSP0DynamicHW_9     |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |89      |5         |qSP0SpillReload0_9  |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |89      |6         |qSP0IO0_9           |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |89      |14        |qActTbl             |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |90      |0         |qActDynamicHW_10    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |90      |1         |qDVE0SpillReload0_10|TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |90      |2         |qPooDynamic_10      |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |90      |3         |qPooSpillReload0_10 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |90      |4         |qSP0DynamicHW_10    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |90      |5         |qSP0SpillReload0_10 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |90      |6         |qSP0IO0_10          |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |90      |14        |qDveTbl             |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |91      |0         |qActDynamicHW_11    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |91      |1         |qDVE0SpillReload0_11|TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |91      |2         |qPooDynamic_11      |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |91      |3         |qPooSpillReload0_11 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |91      |4         |qSP0DynamicHW_11    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |91      |5         |qSP0SpillReload0_11 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |91      |6         |qSP0IO0_11          |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |92      |0         |qActDynamicHW_12    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |92      |1         |qDVE0SpillReload0_12|TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |92      |2         |qPooDynamic_12      |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |92      |3         |qPooSpillReload0_12 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |92      |4         |qSP0DynamicHW_12    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |92      |5         |qSP0SpillReload0_12 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |92      |6         |qSP0IO0_12          |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |93      |0         |qActDynamicHW_13    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |93      |1         |qDVE0SpillReload0_13|TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |93      |2         |qPooDynamic_13      |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |93      |3         |qPooSpillReload0_13 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |93      |4         |qSP0DynamicHW_13    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |93      |5         |qSP0SpillReload0_13 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |93      |6         |qSP0IO0_13          |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |94      |0         |qActDynamicHW_14    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |94      |1         |qDVE0SpillReload0_14|TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |94      |2         |qPooDynamic_14      |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |94      |3         |qPooSpillReload0_14 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |94      |4         |qSP0DynamicHW_14    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |94      |5         |qSP0SpillReload0_14 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |94      |6         |qSP0IO0_14          |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |95      |0         |qActDynamicHW_15    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |95      |1         |qDVE0SpillReload0_15|TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |95      |2         |qPooDynamic_15      |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |95      |3         |qPooSpillReload0_15 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |95      |4         |qSP0DynamicHW_15    |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |95      |5         |qSP0SpillReload0_15 |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+|0    |5    |95      |6         |qSP0IO0_15          |TX_DATA_AXI_TIMEOUT_ERROR|RDR_DATA_AXI_RESPONSE_ERROR|
+----------------------------------------------------------------------------------------------------------
+
+2026-Nov-29 14:37:12.745765 2711877:2712286 ERROR   NRT:nrt_infodump                            LNC: 3
+2026-Nov-29 14:37:12.759799 2711877:2712286 ERROR   NRT:nrt_infodump                            Visible cores: 0, 1, 2, 3
+2026-Nov-29 14:37:12.759834 2711877:2712286 ERROR   NRT:nrt_infodump                            Environment:
+2026-Nov-29 14:37:12.759841 2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_LIBRARY_PATH=/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/libneuronxla/libneuronpjrt.so
+2026-Nov-29 14:37:12.759848 2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_RT_ROOT_COMM_ID=localhost:62182
+2026-Nov-29 14:37:12.759854 2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_PLATFORM_TARGET_OVERRIDE=trn2
+2026-Nov-29 14:37:12.759860 2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_LOGICAL_NC_CONFIG=2
+2026-Nov-29 14:37:12.759866 2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_RT_DISABLE_EXECUTION_BARRIER=1
+2026-Nov-29 14:37:12.759872 2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_RT_NUMERICAL_ERRORS_VERBOSITY=none
+2026-Nov-29 14:37:12.759885 2711877:2712286 ERROR   NRT:nrt_infodump                            -------------8<-----------[ cut to here ]-----------8<------------
+2026-Nov-29 14:37:12.749630 2711877:2717216 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 2] Instruction pointers [physical (neff)]: Tensor 0x4428c3c680 (39129) Vector 0x4428994b00 (7324) Scalar 0x45d82f4c00 (2287) GPSIMD 0x4428e43d40 (6522) Sync 0x4428ef9000 (6621) 
+2026-Nov-29 14:37:12.760408 2711877:2717216 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 2] Semaphore values 3=243 4=2022 5=19473 6=6303 8=4 9=4 10=4 11=4 12=4 13=4 14=4 15=4 16=4 17=4 18=4 19=4 20=4 21=4 22=4 23=3 24=1359 26=704 27=704 28=704 29=704 30=704 31=704 32=688 33=688 34=688 35=688 36=688 37=688 38=688 39=688 40=688 41=688 42=1120 43=1120 44=1120 45=1120 46=1120 47=1120 48=1120 49=1120 50=1120 51=1120 52=1120 53=1120 54=1120 55=1104 56=1104 57=1104 58=64 59=64 60=64 61=48 62=48 63=48 64=48 65=48 66=48 67=48 68=48 69=48 70=48 71=48 72=48 73=48 74=144 75=144 76=144 77=144 78=144 79=144 80=128 
+2026-Nov-29 14:37:12.756554 2711877:2717214 ERROR  TDRV:exec_request_progress_one_step          [LNC 0] Failed to progress Neuron Core Exec State, error: 5
+2026-Nov-29 14:37:12.760688 2711877:2717216 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 2] Semaphore values 81=128 82=128 83=128 84=128 85=128 86=128 87=128 88=128 89=128 90=592 91=592 92=592 93=592 94=592 95=592 96=592 97=592 98=592 99=592 100=592 101=592 102=592 103=592 104=576 105=576 106=16 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+2026-Nov-29 14:37:12.761648 2711877:2717214 ERROR  NMGR:tpb_xu_step                             Failed to progress exec state, Execution Unit[1] encountered fatal error [NRT_EXEC_HW_ERR_DMA_ABORT].
+2026-Nov-29 14:37:12.764158 2711877:2717216 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 3] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+2026-Nov-29 14:37:13.074291 2711877:2717216 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 3] Instruction pointers [physical (neff)]: Tensor 0x4429247e80 (37817) Vector 0x4428fb3580 (7750) Scalar 0x45d8727c80 (1457) GPSIMD 0x4429454b00 (6641) Sync 0x442950e140 (6935) 
+2026-Nov-29 14:37:13.078657 2711877:2717216 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 3] Semaphore values 3=197 4=1319 5=18801 6=6721 8=4 9=4 10=4 11=4 12=4 13=4 14=4 15=4 16=4 17=4 18=4 19=4 20=4 21=4 22=4 23=3 24=1359 26=688 27=688 28=688 29=688 30=688 31=672 32=672 33=672 34=672 35=672 36=672 37=672 38=672 39=672 40=672 41=672 42=1120 43=1120 44=1120 45=1120 46=1120 47=1120 48=1120 49=1120 50=1120 51=1120 52=1120 53=1120 54=1120 55=1104 56=1104 57=1104 58=144 59=144 60=144 61=144 62=144 63=144 64=128 65=128 66=128 67=128 68=128 69=128 70=128 71=128 72=128 73=128 74=16 75=16 76=16 90=48 91=32 
+2026-Nov-29 14:37:13.078416 2711877:2712283 ERROR  NMGR:kmgr_exec                               Failed to execute model: 10059, error: 1203
+2026-Nov-29 14:37:13.078924 2711877:2717216 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 3] Semaphore values 92=32 93=32 94=32 95=32 96=32 97=32 98=32 99=32 100=32 101=32 102=32 103=32 104=32 105=32 106=592 107=592 108=592 109=592 110=592 111=592 112=592 113=592 114=592 115=592 116=592 117=592 118=592 119=592 120=576 121=576 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+2026-Nov-29 14:37:13.410080 2711877:2717216 ERROR  TDRV:exec_request_progress_one_step          [LNC 2] Failed to progress Neuron Core Exec State, error: 5
+2026-Nov-29 14:37:13.412352 2711877:2717216 ERROR  NMGR:tpb_xu_step                             Failed to progress exec state, Execution Unit[201] encountered fatal error [NRT_EXEC_HW_ERR_COLLECTIVES].
+2026-Nov-29 14:37:13.415682 2711877:2712285 ERROR  NMGR:kmgr_exec                               Failed to execute model: 10057, error: 1200
+2026-Nov-29 14:37:16.669946 2711877:2712286 ERROR   NRT:nrt_execute_repeat                      Failed to execute model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff with status 1200
+2026-Nov-29 14:37:16.673583 2711877:2712284 ERROR   NRT:nrt_execute_repeat                      Failed to execute model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff with status 1200
+2026-Nov-29 14:37:17.008676 2711877:2712283 ERROR   NRT:nrt_execute_repeat                      Failed to execute model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff with status 1203
+2026-Nov-29 14:37:17.319665 2711877:2712285 ERROR   NRT:nrt_execute_repeat                      Failed to execute model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff with status 1200
+Traceback (most recent call last):
+  File "/home/ubuntu/nki-moe-megakernel/.claude/worktrees/q1q2/main.py", line 1316, in <module>
+    main()
+  File "/home/ubuntu/nki-moe-megakernel/.claude/worktrees/q1q2/main.py", line 1150, in main
+    report = benchmark_sampling(model, tokenizer, generation_config, args.prompts)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/nki-moe-megakernel/.claude/worktrees/q1q2/main.py", line 607, in benchmark_sampling
+    e2e_benchmark.run()
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/utils/benchmark.py", line 479, in run
+    self.benchmark_func()
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/utils/hf_adapter.py", line 136, in generate
+    return super().generate(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/transformers/generation/utils.py", line 2566, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/utils/hf_adapter.py", line 200, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/models/model_base.py", line 3428, in forward
+    outputs, is_run_on_neuron = self._get_model_outputs(
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/models/model_base.py", line 3723, in _get_model_outputs
+    outputs = self.token_generation_model(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1881, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1829, in inner
+    result = forward_call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/models/model_wrapper.py", line 1344, in forward
+    outputs = self._forward(*args)
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed_inference/models/model_wrapper.py", line 718, in _forward
+    return self.model(*args)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: The following operation failed in the TorchScript interpreter.
+Traceback of TorchScript, serialized code (most recent call last):
+  File "code/__torch__/neuronx_distributed/trace/spmd.py", line 17, in forward
+    nxd_model = self.nxd_model
+    _0 = [argument_1, argument_2, argument_3, argument_4, argument_5, argument_6, argument_7]
+    _1, _2, = (nxd_model).forward(_0, )
+               ~~~~~~~~~~~~~~~~~~ <--- HERE
+    return [_1, _2]
+class NxDModel(Module):
+  File "code/__torch__/neuronx_distributed/trace/spmd.py", line 162, in forward
+    _32 = torch.eq("token_generation_model", model_name)
+    if _32:
+      result3 = (token_generation_model).forward(flattened_inputs26, torch.tensor(bucket_idx, dtype=3), )
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ <--- HERE
+      result2 = result3
+    else:
+  File "code/__torch__/neuronx_distributed/trace/spmd.py", line 566, in forward
+    if initialized:
+      models2 = self.models
+      output = (models2[bucket_idx]).forward(inputs, )
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ <--- HERE
+      _164 = output
+    else:
+
+Traceback of TorchScript, original code (most recent call last):
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed/trace/spmd.py", line 237, in forward
+        for name, model in self.models.items():
+            if name == model_name:
+                result = model.forward(flattened_inputs, torch.tensor(bucket_idx, dtype=torch.int32))
+                         ~~~~~~~~~~~~~ <--- HERE
+    
+        result = self.packer(result)
+  File "/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/neuronx_distributed/trace/spmd.py", line 32, in forward
+    
+        if initialized:
+            output = self.models[bucket_idx].forward(inputs)
+                     ~~~~~~~~~~~~~~~~~~~~~~~ <--- HERE
+            return output
+        else:
+RuntimeError: Failed to execute the model status=1203 message=
+
+2026-Nov-29 14:38:14.639623 2711877:2717215 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 6] Model stop timeout (30000 ms) for TPBs
+2026-Nov-29 14:38:14.639721 2711877:2717214 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 4] Model stop timeout (30000 ms) for TPBs
+2026-Nov-29 14:38:14.640720 2711877:2717214 ERROR  TDRV:kbl_wait_model_stop_request             [ND 0][NC 4] Failed to wait for model stop request
+2026-Nov-29 14:38:14.640727 2711877:2717214 ERROR  NMGR:dlr_wait_model_stop_request             [LNC 0] failed to kickoff model stop request
+2026-Nov-29 14:38:14.640733 2711877:2717214 ERROR  NMGR:tpb_xu_step                             [XU 1] Failed to wait for model stop request
+2026-Nov-29 14:38:14.639778 2711877:2717217 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 0] Model stop timeout (30000 ms) for TPBs
+2026-Nov-29 14:38:14.640975 2711877:2717217 ERROR  TDRV:kbl_wait_model_stop_request             [ND 0][NC 0] Failed to wait for model stop request
+2026-Nov-29 14:38:14.640983 2711877:2717217 ERROR  NMGR:dlr_wait_model_stop_request             [LNC 3] failed to kickoff model stop request
+2026-Nov-29 14:38:14.640989 2711877:2717217 ERROR  NMGR:tpb_xu_step                             [XU 301] Failed to wait for model stop request
+2026-Nov-29 14:38:14.639795 2711877:2717216 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 2] Model stop timeout (30000 ms) for TPBs
+2026-Nov-29 14:38:14.640701 2711877:2717215 ERROR  TDRV:kbl_wait_model_stop_request             [ND 0][NC 6] Failed to wait for model stop request
+2026-Nov-29 14:38:14.641113 2711877:2717216 ERROR  TDRV:kbl_wait_model_stop_request             [ND 0][NC 2] Failed to wait for model stop request
+2026-Nov-29 14:38:14.641133 2711877:2717215 ERROR  NMGR:dlr_wait_model_stop_request             [LNC 1] failed to kickoff model stop request
+2026-Nov-29 14:38:14.641142 2711877:2717216 ERROR  NMGR:dlr_wait_model_stop_request             [LNC 2] failed to kickoff model stop request
+2026-Nov-29 14:38:14.641157 2711877:2717216 ERROR  NMGR:tpb_xu_step                             [XU 201] Failed to wait for model stop request
+2026-Nov-29 14:38:14.641151 2711877:2717215 ERROR  NMGR:tpb_xu_step                             [XU 101] Failed to wait for model stop request
+2026-Nov-29 14:38:14.768771 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 0] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:14.868829 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 0] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:14.977213 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 1] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:15.077277 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 1] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:15.182211 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 2] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:15.282265 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 2] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:15.389826 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 3] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:15.489881 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 3] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:15.595551 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 4] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:15.695606 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 4] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:15.804720 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 5] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:15.904773 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 5] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:16.011825 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 6] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:16.111880 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 6] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:16.217771 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 7] NRT close timeout (100 ms) for TPBs
+2026-Nov-29 14:38:16.317826 2711877:2711877 ERROR  TDRV:consume_ready_exec_notification_v2      [ND 0][NC 7] NRT close timeout (100 ms) for TPBs
+Command exited with non-zero status 1
+	Command being timed: "python main.py --model qwen3_moe --mode evaluate_single --platform-target trn2 --model-path /home/ubuntu/qwen-30b-a3b/hf_model --compiled-model-path /home/ubuntu/qwen-30b-a3b/traced_nki_trn2_229_s8192_greedy_sweep --tp-degree 4 --logical-nc-config 2 --enable-nki --seq-len 8192 --on-device-sampling --top-k 1 --do-sample  --output-logits --skip-compile"
+	User time (seconds): 1084.11
+	System time (seconds): 556.60
+	Percent of CPU this job got: 89%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 30:37.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 121322392
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2488470
+	Minor (reclaiming a frame) page faults: 53791598
+	Voluntary context switches: 8544863
+	Involuntary context switches: 23213
+	Swaps: 0
+	File system inputs: 128839368
+	File system outputs: 537008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+EXIT_STATUS=1
+JOB_DONE

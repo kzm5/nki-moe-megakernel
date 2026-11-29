@@ -1,0 +1,371 @@
+[992587.292528] neuron:npid_attach: neuron:npid_attach: pid=2458603, slot=0
+[992587.303892] neuron:npid_detach: neuron:npid_detach: pid=2458603, slot=0
+[993191.374200] neuron:ncrwl_nc_range_mark: pid:2458909  claiming neuron cores: 00-07
+[993192.135819] neuron:npid_attach: neuron:npid_attach: pid=2458909, slot=0
+[993192.253361] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2458909
+[993201.726198] neuron:nr_reset_thread_fn: nd0: reset request 2458909 completed
+[993201.746159] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[993201.764920] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[993201.784474] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[993201.803503] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[993201.862672] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[993201.881488] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[993201.900997] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[993201.920067] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[994618.516226] neuron:ncrwl_nc_range_unmark: pid:2458909  releasing neuron core in range: 00-07
+[994619.041512] neuron:npid_detach: neuron:npid_detach: pid=2458909, slot=0
+[995222.365989] neuron:ncrwl_nc_range_mark: pid:2470557  claiming neuron cores: 00-07
+[995223.368180] neuron:npid_attach: neuron:npid_attach: pid=2470557, slot=0
+[995223.487348] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2470557
+[995232.134195] neuron:nr_reset_thread_fn: nd0: reset request 2470557 completed
+[995232.157991] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[995232.178571] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[995232.206304] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[995232.227562] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[995232.274597] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[995232.295474] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[995232.322782] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[995232.343903] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[996697.633332] neuron:ncrwl_nc_range_unmark: pid:2470557  releasing neuron core in range: 00-07
+[996698.123127] neuron:npid_detach: neuron:npid_detach: pid=2470557, slot=0
+[997339.770118] neuron:ncrwl_nc_range_mark: pid:2480930  claiming neuron cores: 00-07
+[997341.157226] neuron:npid_attach: neuron:npid_attach: pid=2480930, slot=0
+[997341.273734] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2480930
+[997350.022499] neuron:nr_reset_thread_fn: nd0: reset request 2480930 completed
+[997350.043292] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[997350.063935] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[997350.084082] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[997350.104742] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[997350.160082] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[997350.180603] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[997350.200459] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[997350.221259] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[999075.743525] neuron:ncrwl_nc_range_unmark: pid:2480930  releasing neuron core in range: 00-07
+[999076.230419] neuron:npid_detach: neuron:npid_detach: pid=2480930, slot=0
+[999642.153093] neuron:ncrwl_nc_range_mark: pid:2489985  claiming neuron cores: 00-07
+[999642.724078] neuron:npid_attach: neuron:npid_attach: pid=2489985, slot=0
+[999642.838571] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2489985
+[999653.559457] neuron:nr_reset_thread_fn: nd0: reset request 2489985 completed
+[999653.580098] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[999653.613873] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[999653.638572] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[999653.659535] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[999653.696779] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[999653.730295] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[999653.755251] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[999653.776052] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1001037.520737] neuron:ncrwl_nc_range_unmark: pid:2489985  releasing neuron core in range: 00-07
+[1001038.041633] neuron:npid_detach: neuron:npid_detach: pid=2489985, slot=0
+[1001630.240433] neuron:ncrwl_nc_range_mark: pid:2498522  claiming neuron cores: 00-07
+[1001631.106809] neuron:npid_attach: neuron:npid_attach: pid=2498522, slot=0
+[1001631.221679] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2498522
+[1001639.654495] neuron:nr_reset_thread_fn: nd0: reset request 2498522 completed
+[1001639.676127] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1001639.700783] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1001639.720361] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1001639.741495] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1001639.792681] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1001639.817163] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1001639.836811] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1001639.858220] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1003085.862886] neuron:ncrwl_nc_range_unmark: pid:2498522  releasing neuron core in range: 00-07
+[1003086.351515] neuron:npid_detach: neuron:npid_detach: pid=2498522, slot=0
+[1003487.494913] neuron:ncrwl_nc_range_mark: pid:2508089  claiming neuron cores: 00-07
+[1003488.518587] neuron:npid_attach: neuron:npid_attach: pid=2508089, slot=0
+[1003488.635790] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2508089
+[1003497.276832] neuron:nr_reset_thread_fn: nd0: reset request 2508089 completed
+[1003497.297217] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1003497.317926] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1003497.337660] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1003497.357733] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1003497.413146] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1003497.434521] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1003497.454357] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1003497.474688] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1005228.510322] neuron:ncrwl_nc_range_unmark: pid:2508089  releasing neuron core in range: 00-07
+[1005229.004677] neuron:npid_detach: neuron:npid_detach: pid=2508089, slot=0
+[1005705.562479] neuron:ncrwl_nc_range_mark: pid:2518656  claiming neuron cores: 00-07
+[1005706.235360] neuron:npid_attach: neuron:npid_attach: pid=2518656, slot=0
+[1005706.348424] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2518656
+[1005715.404228] neuron:nr_reset_thread_fn: nd0: reset request 2518656 completed
+[1005715.425030] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1005715.445842] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1005715.466240] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1005715.488175] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1005715.542005] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1005715.562334] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1005715.582676] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1005715.604690] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1007345.904277] neuron:ncrwl_nc_range_unmark: pid:2518656  releasing neuron core in range: 00-07
+[1007346.443167] neuron:npid_detach: neuron:npid_detach: pid=2518656, slot=0
+[1007457.789227] neuron:ncrwl_nc_range_mark: pid:2530065  claiming neuron cores: 00-07
+[1007457.870680] neuron:npid_attach: neuron:npid_attach: pid=2530065, slot=0
+[1007457.980713] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2530065
+[1007466.106474] neuron:nr_reset_thread_fn: nd0: reset request 2530065 completed
+[1007466.126782] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1007466.146760] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1007466.168248] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1007466.189548] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1007466.243269] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1007466.263412] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1007466.284861] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1007466.306294] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1008524.723078] neuron:ncrwl_nc_range_unmark: pid:2530065  releasing neuron core in range: 00-07
+[1008525.214693] neuron:npid_detach: neuron:npid_detach: pid=2530065, slot=0
+[1009240.840666] neuron:ncrwl_nc_range_mark: pid:2537843  claiming neuron cores: 00-07
+[1009241.912784] neuron:npid_attach: neuron:npid_attach: pid=2537843, slot=0
+[1009242.022433] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2537843
+[1009253.057347] neuron:nr_reset_thread_fn: nd0: reset request 2537843 completed
+[1009253.076918] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1009253.096609] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1009253.116367] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1009253.136799] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1009253.193909] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1009253.213522] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1009253.232609] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1009253.253015] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1011057.059798] neuron:ncrwl_nc_range_unmark: pid:2537843  releasing neuron core in range: 00-07
+[1011057.543420] neuron:npid_detach: neuron:npid_detach: pid=2537843, slot=0
+[1011584.940813] neuron:ncrwl_nc_range_mark: pid:2552092  claiming neuron cores: 00-07
+[1011585.613331] neuron:npid_attach: neuron:npid_attach: pid=2552092, slot=0
+[1011585.726374] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2552092
+[1011596.138218] neuron:nr_reset_thread_fn: nd0: reset request 2552092 completed
+[1011596.158226] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1011596.193376] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1011596.212220] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1011596.234840] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1011596.274271] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1011596.309727] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1011596.328724] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1011596.351517] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1013007.682248] neuron:ncrwl_nc_range_unmark: pid:2552092  releasing neuron core in range: 00-07
+[1013008.188534] neuron:npid_detach: neuron:npid_detach: pid=2552092, slot=0
+[1013375.638320] neuron:ncrwl_nc_range_mark: pid:2564804  claiming neuron cores: 00-07
+[1013376.721989] neuron:npid_attach: neuron:npid_attach: pid=2564804, slot=0
+[1013376.850743] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2564804
+[1013386.744727] neuron:nr_reset_thread_fn: nd0: reset request 2564804 completed
+[1013386.767117] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1013386.785812] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1013386.809699] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1013386.830713] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1013386.883239] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1013386.902339] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1013386.926370] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1013386.947530] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1014998.886196] neuron:ncrwl_nc_range_unmark: pid:2564804  releasing neuron core in range: 00-07
+[1014999.374788] neuron:npid_detach: neuron:npid_detach: pid=2564804, slot=0
+[1015574.210117] neuron:ncrwl_nc_range_mark: pid:2577935  claiming neuron cores: 00-07
+[1015575.379060] neuron:npid_attach: neuron:npid_attach: pid=2577935, slot=0
+[1015575.489854] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2577935
+[1015584.240789] neuron:nr_reset_thread_fn: nd0: reset request 2577935 completed
+[1015584.261867] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1015584.288872] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1015584.314489] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1015584.334960] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1015584.378750] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1015584.405554] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1015584.430947] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1015584.451420] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1017309.400133] neuron:ncrwl_nc_range_unmark: pid:2577935  releasing neuron core in range: 00-07
+[1017309.884776] neuron:npid_detach: neuron:npid_detach: pid=2577935, slot=0
+[1017616.417709] neuron:ncrwl_nc_range_mark: pid:2594319  claiming neuron cores: 00-07
+[1017617.096519] neuron:npid_attach: neuron:npid_attach: pid=2594319, slot=0
+[1017617.208868] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2594319
+[1017625.335838] neuron:nr_reset_thread_fn: nd0: reset request 2594319 completed
+[1017625.358216] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1017625.378892] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1017625.400173] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1017625.420243] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1017625.475234] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1017625.495396] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1017625.516906] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1017625.536886] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1019078.339163] neuron:ncrwl_nc_range_unmark: pid:2594319  releasing neuron core in range: 00-07
+[1019078.862933] neuron:npid_detach: neuron:npid_detach: pid=2594319, slot=0
+[1019694.313945] neuron:ncrwl_nc_range_mark: pid:2607926  claiming neuron cores: 00-07
+[1019695.463201] neuron:npid_attach: neuron:npid_attach: pid=2607926, slot=0
+[1019695.574042] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2607926
+[1019704.318953] neuron:nr_reset_thread_fn: nd0: reset request 2607926 completed
+[1019704.349836] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1019704.369551] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1019704.391124] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1019704.411411] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1019704.466412] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1019704.486497] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1019704.507631] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1019704.527925] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1021442.658585] neuron:ncrwl_nc_range_unmark: pid:2607926  releasing neuron core in range: 00-07
+[1021443.161671] neuron:npid_detach: neuron:npid_detach: pid=2607926, slot=0
+[1021870.709454] neuron:ncrwl_nc_range_mark: pid:2626055  claiming neuron cores: 00-07
+[1021872.007314] neuron:npid_attach: neuron:npid_attach: pid=2626055, slot=0
+[1021872.116124] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2626055
+[1021880.965983] neuron:nr_reset_thread_fn: nd0: reset request 2626055 completed
+[1021880.988650] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1021881.009512] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1021881.031357] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1021881.051279] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1021881.105197] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1021881.125947] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1021881.148118] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1021881.167751] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1023587.429202] neuron:ncrwl_nc_range_unmark: pid:2626055  releasing neuron core in range: 00-07
+[1023587.913204] neuron:npid_detach: neuron:npid_detach: pid=2626055, slot=0
+[1027005.101244] neuron:ncrwl_nc_range_mark: pid:2643802  claiming neuron cores: 00-07
+[1027005.190526] neuron:npid_attach: neuron:npid_attach: pid=2643802, slot=0
+[1027005.300343] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2643802
+[1027014.046302] neuron:nr_reset_thread_fn: nd0: reset request 2643802 completed
+[1027014.072439] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1027014.092007] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1027014.114714] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1027014.137208] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1027014.189177] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1027014.208501] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1027014.231139] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1027014.253898] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1028527.706225] neuron:ncrwl_nc_range_unmark: pid:2643802  releasing neuron core in range: 00-07
+[1028528.239313] neuron:npid_detach: neuron:npid_detach: pid=2643802, slot=0
+[1028958.201359] neuron:ncrwl_nc_range_mark: pid:2689494  claiming neuron cores: 00-07
+[1028959.044361] neuron:npid_attach: neuron:npid_attach: pid=2689494, slot=0
+[1028959.153681] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2689494
+[1028967.796493] neuron:nr_reset_thread_fn: nd0: reset request 2689494 completed
+[1028967.818390] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1028967.838463] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1028967.860709] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1028967.882680] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1028967.934958] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1028967.955061] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1028967.977246] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1028967.999188] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1029802.332588] neuron:ncrwl_nc_range_unmark: pid:2689494  releasing neuron core in range: 00-07
+[1029802.923186] neuron:npid_detach: neuron:npid_detach: pid=2689494, slot=0
+[1030186.040327] neuron:ncrwl_nc_range_mark: pid:2702003  claiming neuron cores: 00-07
+[1030186.227883] neuron:npid_attach: neuron:npid_attach: pid=2702003, slot=0
+[1030186.338380] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2702003
+[1030195.920154] neuron:nr_reset_thread_fn: nd0: reset request 2702003 completed
+[1030195.942055] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1030195.964084] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1030195.986743] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1030196.006320] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1030196.058045] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1030196.080841] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1030196.103161] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1030196.122901] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1030743.157818] neuron:ncrwl_nc_range_unmark: pid:2702003  releasing neuron core in range: 00-07
+[1030743.629024] neuron:npid_detach: neuron:npid_detach: pid=2702003, slot=0
+[1031576.407362] neuron:ncrwl_nc_range_mark: pid:2711877  claiming neuron cores: 00-07
+[1031577.477516] neuron:npid_attach: neuron:npid_attach: pid=2711877, slot=0
+[1031577.626253] neuron:nr_reset_thread_fn: nd0: initiating TPB reset request 2711877
+[1031586.373018] neuron:nr_reset_thread_fn: nd0: reset request 2711877 completed
+[1031586.395593] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 0
+[1031586.418953] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 1
+[1031586.440713] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 2
+[1031586.462906] neuron:ncdev_hbm_scrub_start: Scrubbing nd0 HBM 3
+[1031586.512327] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 0
+[1031586.535584] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 1
+[1031586.557652] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 2
+[1031586.579244] neuron:ncdev_hbm_scrub_wait_for_cmpl: Scrub completed for nd0 HBM 3
+[1032823.545708]  2711877:2717216 ERROR  TDRV:exec_consume_topsp_cc_notifications     [ND 0][NC 2] Failed to receive MODEL_STOP notification from all TOPSPs (f).Have not received new notification in 31 seconds, CC perf data will not be available
+[1032823.545742]  2711877:2717214 ERROR  TDRV:exec_consume_topsp_cc_notifications     [ND 0][NC 4] Failed to receive MODEL_STOP notification from all TOPSPs (f).Have not received new notification in 31 seconds, CC perf data will not be available
+[1032823.545777]  2711877:2717215 ERROR  TDRV:exec_consume_topsp_cc_notifications     [ND 0][NC 6] Failed to receive MODEL_STOP notification from all TOPSPs (f).Have not received new notification in 31 seconds, CC perf data will not be available
+[1032823.545807]  2711877:2717215 ERROR  TDRV:exec_consume_topsp_cc_notifications     (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 6] TOPSP 12 missing collectives status on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff. Suspected hang in collectives operation 63: (OP:1, STREAM:0). Only got collectives START notification.
+[1032823.545966]  2711877:2717217 ERROR  TDRV:exec_consume_topsp_cc_notifications     [ND 0][NC 0] Failed to receive MODEL_STOP notification from all TOPSPs (f).Have not received new notification in 31 seconds, CC perf data will not be available
+[1032823.545989]  2711877:2717217 ERROR  TDRV:exec_consume_topsp_cc_notifications     (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 0] TOPSP 0 missing collectives status on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff. Suspected hang in collectives operation 63: (OP:1, STREAM:0). Only got collectives START notification.
+[1032823.547166] neuron:timestamp=2026-11-29T14:37:05Z NEURON_HW_ERR=HANG_ON_COLLECTIVES instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=6 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032823.547296] neuron:timestamp=2026-11-29T14:37:05Z NEURON_HW_ERR=HANG_ON_COLLECTIVES instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=0 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032823.548583]  2711877:2717216 ERROR  TDRV:exec_consume_topsp_cc_notifications     (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 2] TOPSP 4 missing collectives status on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff. Suspected hang in collectives operation 63: (OP:1, STREAM:0). Only got collectives START notification.
+[1032823.551506]  2711877:2717214 ERROR  TDRV:exec_consume_topsp_cc_notifications     (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 4] TOPSP 8 missing collectives status on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff. Suspected hang after successful execution of collectives operation 0: (OP:0, STREAM:0). Likely not a collectives issue, check for hangs on instructions between collective operations.
+[1032823.554403] neuron:timestamp=2026-11-29T14:37:05Z NEURON_HW_ERR=HANG_ON_COLLECTIVES instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=2 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032829.627729]  2711877:2717217 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 0] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+[1032829.632906]  2711877:2717217 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 0] Instruction pointers [physical (neff)]: Tensor 0x429254680 (39129) Vector 0x428facb00 (7324) Scalar 0x5d8714c00 (2287) GPSIMD 0x42945bd40 (6522) Sync 0x429511000 (6621) 
+[1032829.637186]  2711877:2717217 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 0] Semaphore values 81=128 82=128 83=128 84=128 85=128 86=128 87=128 88=128 89=128 90=592 91=592 92=592 93=592 94=592 95=592 96=592 97=592 98=592 99=592 100=592 101=592 102=592 103=592 104=576 105=576 106=16 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+[1032829.965863]  2711877:2717217 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 1] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+[1032829.970560]  2711877:2717215 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 6] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+[1032830.305020]  2711877:2717217 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 1] Instruction pointers [physical (neff)]: Tensor 0x428c2fe80 (37817) Vector 0x42899b580 (7750) Scalar 0x5d82e7c80 (1457) GPSIMD 0x428e3cb00 (6641) Sync 0x428ef6140 (6935) 
+[1032830.308984]  2711877:2717214 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 4] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+[1032830.312924]  2711877:2717217 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 1] Semaphore values 92=32 93=32 94=32 95=32 96=32 97=32 98=32 99=32 100=32 101=32 102=32 103=32 104=32 105=32 106=592 107=592 108=592 109=592 110=592 111=592 112=592 113=592 114=592 115=592 116=592 117=592 118=592 119=592 120=576 121=576 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+[1032830.313386]  2711877:2717215 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 6] Instruction pointers [physical (neff)]: Tensor 0x804428c3c680 (39129) Vector 0x804428994b00 (7324) Scalar 0x8045d82f4c00 (2287) GPSIMD 0x804428e43d40 (6522) Sync 0x804428ef9000 (6621) 
+[1032830.318560] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=HANG_ON_COMPUTE instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=1 serial-num=736582269398b083 action=SEE_DOCUMENTATION
+[1032830.318870]  2711877:2717214 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 4] Instruction pointers [physical (neff)]: Tensor 0x800428c64680 (39129) Vector 0x8004289bcb00 (7324) Scalar 0x8005d82f4c00 (2287) GPSIMD 0x800428e6bc00 (6517) Sync 0x800428f21000 (6621) 
+[1032830.319387]  2711877:2717214 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 4] Semaphore values 81=128 82=128 83=128 84=128 85=128 86=128 87=128 88=128 89=128 90=592 91=592 92=592 93=592 94=592 95=592 96=592 97=592 98=592 99=592 100=592 101=592 102=592 103=592 104=576 105=576 106=16 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+[1032830.319393] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=HANG_ON_COMPUTE instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=4 serial-num=736582269398b083 action=SEE_DOCUMENTATION
+[1032830.321930]  2711877:2717214 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 5] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+[1032830.322435]  2711877:2717215 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 6] Semaphore values 81=128 82=128 83=128 84=128 85=128 86=128 87=128 88=128 89=128 90=592 91=592 92=592 93=592 94=592 95=592 96=592 97=592 98=592 99=592 100=592 101=592 102=592 103=592 104=576 105=576 106=16 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+[1032830.324465]  2711877:2717215 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 7] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+[1032830.327864] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.335291]  2711877:2717217 ERROR  TDRV:exec_request_progress_one_step          [LNC 3] Failed to progress Neuron Core Exec State, error: 5
+[1032830.335321]  2711877:2717215 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 7] Instruction pointers [physical (neff)]: Tensor 0x804429247e80 (37817) Vector 0x804428fb3580 (7750) Scalar 0x8045d8727c80 (1457) GPSIMD 0x804429454b00 (6641) Sync 0x80442950e140 (6935) 
+[1032830.335834]  2711877:2717215 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 7] Semaphore values 92=32 93=32 94=32 95=32 96=32 97=32 98=32 99=32 100=32 101=32 102=32 103=32 104=32 105=32 106=592 107=592 108=592 109=592 110=592 111=592 112=592 113=592 114=592 115=592 116=592 117=592 118=592 119=592 120=576 121=576 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+[1032830.335842] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=HANG_ON_COMPUTE instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=7 serial-num=736582269398b083 action=SEE_DOCUMENTATION
+[1032830.339739]  2711877:2717215 ERROR  TDRV:exec_request_progress_one_step          [LNC 1] Failed to progress Neuron Core Exec State, error: 5
+[1032830.339748]  2711877:2717215 ERROR  NMGR:tpb_xu_step                             Failed to progress exec state, Execution Unit[101] encountered fatal error [NRT_EXEC_HW_ERR_COLLECTIVES].
+[1032830.339896] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.339955] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.340002] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.340058] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.340113] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.340158] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.340201] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.340341]  2711877:2717217 ERROR  NMGR:tpb_xu_step                             Failed to progress exec state, Execution Unit[301] encountered fatal error [NRT_EXEC_HW_ERR_COLLECTIVES].
+[1032830.401961] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.405396] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.408743] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.412800]  2711877:2712286 ERROR   NRT:nrt_infodump                            Neuron runtime information - please include in any support request:
+[1032830.412811]  2711877:2712286 ERROR   NRT:nrt_infodump                            ------------->8------------[ cut here ]------------>8-------------
+[1032830.412817]  2711877:2712286 ERROR   NRT:nrt_infodump                            NRT version: 2.32.31.0 (0234f5ed2d8aa1bf537e2499c0f98834ea94ccbc)
+[1032830.413198] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.413348]  2711877:2712286 ERROR   NRT:nrt_infodump                            Embedded FW version: 1.22.0.0 (8d9f5a1c78551eb3823587d6bb9575f9011314da) loaded from "libnrtucode_extisa.so"
+[1032830.413361]  2711877:2712286 ERROR   NRT:nrt_infodump                            CCOM version: 2.32.28.0- (compat 92)
+[1032830.413367]  2711877:2712286 ERROR   NRT:nrt_infodump                            NCFW version: 2.32.7.0 (57f507416c18e8ea2f03cce342771283f3f50aa7)
+[1032830.413375]  2711877:2712286 ERROR   NRT:nrt_infodump                            Instance ID: i-0f6abedd480e1a691
+[1032830.414462]  2711877:2712286 ERROR   NRT:nrt_infodump                            Cluster ID: 14499700860324645533
+[1032830.414495]  2711877:2712286 ERROR   NRT:nrt_infodump                            Kernel: Linux 6.17.0-1007-aws #7~24.04.1-Ubuntu SMP Thu Jan 22 21:04:49 UTC 2026
+[1032830.416327] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.418108]  2711877:2712286 ERROR   NRT:nrt_infodump                            Nodename: ip-172-31-136-137
+[1032830.419957] neuron:timestamp=2026-11-29T14:37:12Z NEURON_HW_ERR=DMA_ERROR instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=5 serial-num=736582269398b083 action=STOP_START_OR_TERMINATE_INSTANCE
+[1032830.422593]  2711877:2712286 ERROR   NRT:nrt_infodump                            Driver version: 2.28.0.0
+[1032830.425018]  2711877:2717214 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 5] Instruction pointers [physical (neff)]: Tensor 0x80042926dd40 (37684) Vector 0x800428fdb580 (7750) Scalar 0x8005d8727c80 (1457) GPSIMD 0x80042947c9c0 (6636) Sync 0x800429536140 (6935) 
+[1032830.426349]  2711877:2712286 ERROR   NRT:nrt_infodump                            Failure: NRT_EXEC_HW_ERR_COLLECTIVES in nrt_execute()
+[1032830.683147]  2711877:2717216 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 2] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+[1032830.683178]  2711877:2712286 ERROR   NRT:nrt_infodump                            LNC: 3
+[1032830.683517]  2711877:2717214 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 5] Semaphore values 91=32 92=32 93=32 94=32 95=32 96=32 97=32 98=32 99=32 100=32 101=32 102=32 103=32 104=32 105=32 106=592 107=592 108=592 109=592 110=592 111=592 112=592 113=592 114=592 115=592 116=592 117=592 118=592 119=592 120=576 121=576 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+[1032830.688713]  2711877:2717216 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 2] Instruction pointers [physical (neff)]: Tensor 0x4428c3c680 (39129) Vector 0x4428994b00 (7324) Scalar 0x45d82f4c00 (2287) GPSIMD 0x4428e43d40 (6522) Sync 0x4428ef9000 (6621) 
+[1032830.697167]  2711877:2717214 ERROR  TDRV:exec_request_progress_one_step          [LNC 0] Failed to progress Neuron Core Exec State, error: 5
+[1032830.697180]  2711877:2712286 ERROR   NRT:nrt_infodump                            Visible cores: 0, 1, 2, 3
+[1032830.697191]  2711877:2712286 ERROR   NRT:nrt_infodump                            Environment:
+[1032830.697198]  2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_LIBRARY_PATH=/home/ubuntu/venv-neuron-229/lib/python3.12/site-packages/libneuronxla/libneuronpjrt.so
+[1032830.697205]  2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_RT_ROOT_COMM_ID=localhost:62182
+[1032830.697211]  2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_PLATFORM_TARGET_OVERRIDE=trn2
+[1032830.697216]  2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_LOGICAL_NC_CONFIG=2
+[1032830.697223]  2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_RT_DISABLE_EXECUTION_BARRIER=1
+[1032830.697229]  2711877:2712286 ERROR   NRT:nrt_infodump                                NEURON_RT_NUMERICAL_ERRORS_VERBOSITY=none
+[1032830.697242]  2711877:2712286 ERROR   NRT:nrt_infodump                            -------------8<-----------[ cut to here ]-----------8<------------
+[1032830.698046]  2711877:2717216 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 2] Semaphore values 81=128 82=128 83=128 84=128 85=128 86=128 87=128 88=128 89=128 90=592 91=592 92=592 93=592 94=592 95=592 96=592 97=592 98=592 99=592 100=592 101=592 102=592 103=592 104=576 105=576 106=16 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+[1032830.699009]  2711877:2717214 ERROR  NMGR:tpb_xu_step                             Failed to progress exec state, Execution Unit[1] encountered fatal error [NRT_EXEC_HW_ERR_DMA_ABORT].
+[1032830.701517]  2711877:2717216 ERROR  TDRV:exec_request_process_errors             (FATAL-RT-UNDEFINED-STATE) [ND 0][NC 3] execution timeout (30000 ms) on model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff, waiting for execution completion notification
+[1032831.011708]  2711877:2717216 ERROR  TDRV:exec_print_instruction_pointers         [ND 0][NC 3] Instruction pointers [physical (neff)]: Tensor 0x4429247e80 (37817) Vector 0x4428fb3580 (7750) Scalar 0x45d8727c80 (1457) GPSIMD 0x4429454b00 (6641) Sync 0x442950e140 (6935) 
+[1032831.016283]  2711877:2717216 ERROR  TDRV:exec_print_semaphore_values             [ND 0][NC 3] Semaphore values 92=32 93=32 94=32 95=32 96=32 97=32 98=32 99=32 100=32 101=32 102=32 103=32 104=32 105=32 106=592 107=592 108=592 109=592 110=592 111=592 112=592 113=592 114=592 115=592 116=592 117=592 118=592 119=592 120=576 121=576 122=64 123=64 124=64 125=64 126=64 127=64 128=64 129=64 130=64 131=64 132=64 133=64 134=64 135=64 136=64 137=48 
+[1032831.024210] neuron:timestamp=2026-11-29T14:37:13Z NEURON_HW_ERR=HANG_ON_COMPUTE instance-id=i-0f6abedd480e1a691 hostname=ip-172-31-136-137 nd-id=0 nc-id=3 serial-num=736582269398b083 action=SEE_DOCUMENTATION
+[1032831.347473]  2711877:2717216 ERROR  TDRV:exec_request_progress_one_step          [LNC 2] Failed to progress Neuron Core Exec State, error: 5
+[1032831.349723]  2711877:2717216 ERROR  NMGR:tpb_xu_step                             Failed to progress exec state, Execution Unit[201] encountered fatal error [NRT_EXEC_HW_ERR_COLLECTIVES].
+[1032832.074565] neuron:npid_attach: neuron:npid_attach: pid=2730079, slot=1
+[1032832.074572] neuron:npid_attach: neuron:npid_attach: pid=2730057, slot=2
+[1032832.076094] neuron:npid_attach: neuron:npid_attach: pid=2730055, slot=3
+[1032832.263748] neuron:npid_detach: neuron:npid_detach: pid=2730057, slot=2
+[1032832.274703] neuron:npid_detach: neuron:npid_detach: pid=2730079, slot=1
+[1032832.286699] neuron:npid_detach: neuron:npid_detach: pid=2730055, slot=3
+[1032832.322363] neuron:npid_attach: neuron:npid_attach: pid=2730123, slot=1
+[1032832.488775] neuron:npid_detach: neuron:npid_detach: pid=2730123, slot=1
+[1032833.208517] neuron:npid_attach: neuron:npid_attach: pid=2730150, slot=1
+[1032833.349799] neuron:npid_detach: neuron:npid_detach: pid=2730150, slot=1
+[1032833.562639] neuron:npid_attach: neuron:npid_attach: pid=2730175, slot=1
+[1032833.728718] neuron:npid_detach: neuron:npid_detach: pid=2730175, slot=1
+[1032833.902929] neuron:npid_attach: neuron:npid_attach: pid=2730264, slot=1
+[1032834.049715] neuron:npid_detach: neuron:npid_detach: pid=2730264, slot=1
+[1032834.207598] neuron:npid_attach: neuron:npid_attach: pid=2730382, slot=1
+[1032834.349735] neuron:npid_detach: neuron:npid_detach: pid=2730382, slot=1
+[1032834.607395]  2711877:2712286 ERROR   NRT:nrt_execute_repeat                      Failed to execute model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff with status 1200
+[1032834.610985]  2711877:2712284 ERROR   NRT:nrt_execute_repeat                      Failed to execute model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff with status 1200
+[1032834.946085]  2711877:2712283 ERROR   NRT:nrt_execute_repeat                      Failed to execute model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff with status 1203
+[1032835.257065]  2711877:2712285 ERROR   NRT:nrt_execute_repeat                      Failed to execute model /tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff with status 1200
+[1032862.574611] neuron:ncrwl_nc_range_unmark: pid:2711877  releasing neuron core in range: 00-07
+[1032894.622991] neuron:npid_detach: neuron:npid_detach: pid=2711877, slot=0

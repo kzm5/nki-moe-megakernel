@@ -1,0 +1,1588 @@
+{
+  "model_name": "/tmp/nxd_model/token_generation_model/_tp0_bk6/model.MODULE_3bb1a795b739573a8417+dc551b1f.neff",
+  "ncfw_ctx_top_sp": {
+    "configs": {
+      "algo": {
+        "ring": {
+          "channels": [
+          ]
+        },
+        "mesh": {
+          "events": [
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 65535
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 65535
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001018"
+                }
+              },
+              "wait_val": 32,
+              "event_type": 0,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 1
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 12304
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 0
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001028"
+                }
+              },
+              "wait_val": 3,
+              "event_type": 4,
+              "dma_trigger": 1,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 2
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 12304
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 0
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x000080828000102C"
+                }
+              },
+              "wait_val": 3,
+              "event_type": 5,
+              "dma_trigger": 1,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 3
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 65535
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 65535
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001024"
+                }
+              },
+              "wait_val": 32,
+              "event_type": 3,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 4
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 0
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 0
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000808380001030"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000008380001030"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000008280001030"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001030"
+                }
+              },
+              "wait_val": 3,
+              "event_type": 6,
+              "dma_trigger": 0,
+              "direct_trigger": 1,
+              "wait_event": 1,
+              "event_id": 5
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61440
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61440
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001050"
+                }
+              },
+              "wait_val": 8,
+              "event_type": 14,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 6
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 0
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 0
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000808380001020"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000008380001020"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000008280001020"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001020"
+                }
+              },
+              "wait_val": 3,
+              "event_type": 2,
+              "dma_trigger": 0,
+              "direct_trigger": 1,
+              "wait_event": 1,
+              "event_id": 7
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61440
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61440
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001048"
+                }
+              },
+              "wait_val": 8,
+              "event_type": 12,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 8
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61680
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61680
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001034"
+                }
+              },
+              "wait_val": 24,
+              "event_type": 7,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 9
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61680
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61680
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001034"
+                }
+              },
+              "wait_val": 32,
+              "event_type": 7,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 10
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 4097
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 0
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x00008082800010D4"
+                }
+              },
+              "wait_val": 2,
+              "event_type": 57,
+              "dma_trigger": 1,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 11
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 65280
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61455
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001060"
+                }
+              },
+              "wait_val": 16,
+              "event_type": 28,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 12
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61440
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61680
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x00008082800010AC"
+                }
+              },
+              "wait_val": 36,
+              "event_type": 47,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 13
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 65280
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61680
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x00008082800010B0"
+                }
+              },
+              "wait_val": 16,
+              "event_type": 48,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 14
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 65535
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 65535
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x00008082800010B8"
+                }
+              },
+              "wait_val": 32,
+              "event_type": 50,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 15
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 4097
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 0
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x0000808280001088"
+                }
+              },
+              "wait_val": 2,
+              "event_type": 38,
+              "dma_trigger": 1,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 16
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61440
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 61695
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x00008082800010B4"
+                }
+              },
+              "wait_val": 32,
+              "event_type": 49,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 17
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 65535
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100308C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 65535
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x00008082800010BC"
+                }
+              },
+              "wait_val": 32,
+              "event_type": 51,
+              "dma_trigger": 2,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 18
+            },
+            {
+              "dma_apb_bcast_0": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x000080100208C0E0"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 4097
+              },
+              "dma_apb_bcast_1": {
+                "m2s_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "s2m_tail_ptr": {
+                  "soc_addr": "0x0000000000000000"
+                },
+                "mask": 0
+              },
+              "direct_trigger_sema_0": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_1": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "direct_trigger_sema_2": {
+                "addr": {
+                  "soc_addr": "0x0000000000000000"
+                }
+              },
+              "event_wait_sema": {
+                "addr": {
+                  "soc_addr": "0x00008082800010A8"
+                }
+              },
+              "wait_val": 2,
+              "event_type": 46,
+              "dma_trigger": 1,
+              "direct_trigger": 0,
+              "wait_event": 1,
+              "event_id": 19
+            }
+          ]
+        },
+        "hierarchical": {
+          "__stub": "0x0000000000000000"
+        }
+      },
+      "neff": {
+        "dma_alloc_bitmap": [
+          {
+            "queue_id": 11,
+            "dma_engines_bitmap": 65535
+          },
+          {
+            "queue_id": 12,
+            "dma_engines_bitmap": 65535
+          },
+          {
+            "queue_id": 13,
+            "dma_engines_bitmap": 65535
+          },
+          {
+            "queue_id": 0,
+            "dma_engines_bitmap": 0
+          },
+          {
+            "queue_id": 11,
+            "dma_engines_bitmap": 4294901760
+          },
+          {
+            "queue_id": 12,
+            "dma_engines_bitmap": 4294901760
+          },
+          {
+            "queue_id": 13,
+            "dma_engines_bitmap": 4294901760
+          },
+          {
+            "queue_id": 0,
+            "dma_engines_bitmap": 0
+          }
+        ],
+        "barrier_configs": {
+          "execute_device_barrier": 0x1,
+          "host_barrier": {
+            "barrier_start": {
+              "soc_addr": "0x8000100800030003"
+            },
+            "barrier_done": {
+              "addr": {
+                "soc_addr": "0x0000000000008082"
+              }
+            }
+          },
+          "device_barrier": {
+            "dma_apb_bcast": {
+              "m2s_tail_ptr": {
+                "soc_addr": "0x000080100208C0E0"
+              },
+              "s2m_tail_ptr": {
+                "soc_addr": "0x0000000000000000"
+              },
+              "mask": 65535
+            },
+            "dma_sync_sema": [
+              {
+                "dma_sync_sema": {
+                  "addr": {
+                    "soc_addr": "0x0000808280001010"
+                  }
+                }
+              },
+              {
+                "dma_sync_sema": {
+                  "addr": {
+                    "soc_addr": "0x0000000000000000"
+                  }
+                }
+              },
+              {
+                "dma_sync_sema": {
+                  "addr": {
+                    "soc_addr": "0x0000000000000000"
+                  }
+                }
+              },
+              {
+                "dma_sync_sema": {
+                  "addr": {
+                    "soc_addr": "0x0000000000000000"
+                  }
+                }
+              }
+            ],
+            "dma_sync_sema_value": 32,
+            "start_network_proxy": {
+              "soc_addr": "0x0000000000000000"
+            },
+            "tdrbp_low": 0,
+            "tdrbp_high": 0,
+            "desc_count": 6,
+            "dma_engines_bitmap": 65535,
+            "queue_id": 11,
+            "barrier_step_config": [
+              {
+                "m2s_val": 3,
+                "s2m_val": 3,
+                "barrier_sema": [
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000808280001008"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  }
+                ],
+                "target_sema_val": [
+                  {
+                    "target_sema_val": 69
+                  },
+                  {
+                    "target_sema_val": 0
+                  },
+                  {
+                    "target_sema_val": 0
+                  },
+                  {
+                    "target_sema_val": 0
+                  }
+                ]
+              },
+              {
+                "m2s_val": 0,
+                "s2m_val": 0,
+                "barrier_sema": [
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  }
+                ],
+                "target_sema_val": [
+                  {
+                    "target_sema_val": 0
+                  },
+                  {
+                    "target_sema_val": 0
+                  },
+                  {
+                    "target_sema_val": 0
+                  },
+                  {
+                    "target_sema_val": 0
+                  }
+                ]
+              },
+              {
+                "m2s_val": 0,
+                "s2m_val": 0,
+                "barrier_sema": [
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  }
+                ],
+                "target_sema_val": [
+                  {
+                    "target_sema_val": 0
+                  },
+                  {
+                    "target_sema_val": 0
+                  },
+                  {
+                    "target_sema_val": 0
+                  },
+                  {
+                    "target_sema_val": 0
+                  }
+                ]
+              },
+              {
+                "m2s_val": 3,
+                "s2m_val": 3,
+                "barrier_sema": [
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000808280001008"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  },
+                  {
+                    "barrier_sema": {
+                      "addr": {
+                        "soc_addr": "0x0000000000000000"
+                      }
+                    }
+                  }
+                ],
+                "target_sema_val": [
+                  {
+                    "target_sema_val": 17664
+                  },
+                  {
+                    "target_sema_val": 0
+                  },
+                  {
+                    "target_sema_val": 0
+                  },
+                  {
+                    "target_sema_val": 0
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "basic_block_configs": {
+          "table": [
+          ],
+          "switch_completed": {
+            "addr": {
+              "soc_addr": "0x0000000000000000"
+            }
+          },
+          "pring_base_addr": 0x7863b3444a10,
+          "pring_total_desc_num": 0x7863b3444a18
+        },
+        "slot_spad_base_0": {
+          "soc_addr": "0x0000808280200000"
+        },
+        "slot_spad_base_1": {
+          "soc_addr": "0x00008005DF51F5D0"
+        },
+        "slot_spad_base_2": {
+          "soc_addr": "0x00008005DF51F5D0"
+        },
+        "slot_spad_base_3": {
+          "soc_addr": "0x00008005DF51F5D0"
+        },
+        "slot_spad_base_4": {
+          "soc_addr": "0x00008005DF51F5D0"
+        },
+        "slot_spad_base_5": {
+          "soc_addr": "0x00008005DF51F5D0"
+        },
+        "ctrl_spad_base": {
+          "soc_addr": "0x0000808280100000"
+        },
+        "trigger": {
+          "addr": {
+            "soc_addr": "0x0000808280001000"
+          }
+        },
+        "trigger_next": {
+          "addr": {
+            "soc_addr": "0x00008082C0001000"
+          }
+        },
+        "complete": {
+          "addr": {
+            "soc_addr": "0x0000808280001004"
+          }
+        },
+        "complete_prev": {
+          "addr": {
+            "soc_addr": "0x0000000000000000"
+          }
+        },
+        "tpb_stop_sema": {
+          "addr": {
+            "soc_addr": "0x000080280270100C"
+          }
+        },
+        "op_num": 100,
+        "leader": 0x1,
+        "tpb_compl_addr_num": 2
+      },
+      "dev": {
+        "tsync": {
+          "dma_apb_rsvd_addr": {
+            "soc_addr": "0x0000000000000000"
+          },
+          "eng_tpb": {
+            "addr": {
+              "soc_addr": "0x0000000000000000"
+            }
+          },
+          "timestamp_local": {
+            "addr": {
+              "soc_addr": "0x0000000000000000"
+            }
+          },
+          "timestamp_tpb": {
+            "addr": {
+              "soc_addr": "0x0000000000000000"
+            }
+          },
+          "timestamp_tpb_val": 0
+        },
+        "tpb_id": 0x4,
+        "seng_id": 0x2,
+        "dev_id": 0x8,
+        "tpb_ctrl_ack": 140909327941672
+      }
+    },
+    "neff": {
+      "barrier_completed": 1,
+      "op": {
+        "ctrl_entry": {
+          "cc_op": {
+            "algo_type": 8,
+            "algo_sub_type": 0,
+            "trigger_next": 0,
+            "reporter": 0,
+            "ring_wait_complete": 0,
+            "ring_send_complete": 0,
+            "ring": {
+              "channel_list": 0
+            },
+            "mesh": {
+              "sema_shift_offset": 0,
+              "sema_mask": 0
+            }
+            "op_idx": (nil),
+          },
+        }
+      },
+        "tpb_compl": [
+          {
+            "addr": {
+              "soc_addr": "0x0000802802701058"
+            }
+          },
+          {
+            "addr": {
+              "soc_addr": "0x000000010000003F"
+            }
+          }
+        ],
+        "id": 63,
+        "reporter": 1
+      },
+      "basic_block": {
+        "curr_id": 4294967295,
+        "ctrl_spad_addr": {
+          "soc_addr": "0x00008082801001F8"
+        },
+        "slot_spad_addr_0": {
+          "soc_addr": "0x0000808280200BC8"
+        },
+        "slot_spad_addr_1": {
+          "soc_addr": "0x00008005DF51F5D0"
+        },
+        "slot_spad_addr_2": {
+          "soc_addr": "0x00008005DF51F5D0"
+        },
+        "slot_spad_addr_3": {
+          "soc_addr": "0x00008005DF51F5D0"
+        },
+        "slot_spad_addr_4": {
+          "soc_addr": "0x00008005DF51F5D0"
+        },
+        "slot_spad_addr_5": {
+          "soc_addr": "0x00008005DF51F5D0"
+        }
+      }
+    },
+    "algo": {
+      "ring": {
+        "channels": [
+        ]
+      },
+      "hierarchical": {
+        "run_state": 1
+      },
+      "mesh": {
+        "event_index": 120
+      }
+      "dma_descriptors": [
+        "dma_engine_0": {
+          "tx_descs": [
+            "tx_desc_0": {
+              "tx_desc_1": {
+                "tx_desc_2": {
+                  "tx_desc_3": {
+                  ],
+                  "rx_descs": [
+                    "rx_desc_0": {
+                      "rx_desc_1": {
+                        "rx_desc_2": {
+                          "rx_desc_3": {
+                          ]
+                        },
+,
+                        "dma_engine_1": {
+                          "tx_descs": [
+                            "tx_desc_0": {
+                              "tx_desc_1": {
+                                "tx_desc_2": {
+                                  "tx_desc_3": {
+                                  ],
+                                  "rx_descs": [
+                                    "rx_desc_0": {
+                                      "rx_desc_1": {
+                                        "rx_desc_2": {
+                                          "rx_desc_3": {
+                                          ]
+                                        },
+,
+                                        "dma_engine_2": {
+                                          "tx_descs": [
+                                            "tx_desc_0": {
+                                              "tx_desc_1": {
+                                                "tx_desc_2": {
+                                                  "tx_desc_3": {
+                                                  ],
+                                                  "rx_descs": [
+                                                    "rx_desc_0": {
+                                                      "rx_desc_1": {
+                                                        "rx_desc_2": {
+                                                          "rx_desc_3": {
+                                                          ]
+                                                        },
+,
+                                                        "dma_engine_3": {
+                                                          "tx_descs": [
+                                                            "tx_desc_0": {
+                                                              "tx_desc_1": {
+                                                                "tx_desc_2": {
+                                                                  "tx_desc_3": {
+                                                                  ],
+                                                                  "rx_descs": [
+                                                                    "rx_desc_0": {
+                                                                      "rx_desc_1": {
+                                                                        "rx_desc_2": {
+                                                                          "rx_desc_3": {
+                                                                          ]
+                                                                        },
+,
+                                                                        "dma_engine_4": {
+                                                                          "tx_descs": [
+                                                                            "tx_desc_0": {
+                                                                              "tx_desc_1": {
+                                                                                "tx_desc_2": {
+                                                                                  "tx_desc_3": {
+                                                                                  ],
+                                                                                  "rx_descs": [
+                                                                                    "rx_desc_0": {
+                                                                                      "rx_desc_1": {
+                                                                                        "rx_desc_2": {
+                                                                                          "rx_desc_3": {
+                                                                                          ]
+                                                                                        },
+,
+                                                                                        "dma_engine_5": {
+                                                                                          "tx_descs": [
+                                                                                            "tx_desc_0": {
+                                                                                              "tx_desc_1": {
+                                                                                                "tx_desc_2": {
+                                                                                                  "tx_desc_3": {
+                                                                                                  ],
+                                                                                                  "rx_descs": [
+                                                                                                    "rx_desc_0": {
+                                                                                                      "rx_desc_1": {
+                                                                                                        "rx_desc_2": {
+                                                                                                          "rx_desc_3": {
+                                                                                                          ]
+                                                                                                        },
+,
+                                                                                                        "dma_engine_6": {
+                                                                                                          "tx_descs": [
+                                                                                                            "tx_desc_0": {
+                                                                                                              "tx_desc_1": {
+                                                                                                                "tx_desc_2": {
+                                                                                                                  "tx_desc_3": {
+                                                                                                                  ],
+                                                                                                                  "rx_descs": [
+                                                                                                                    "rx_desc_0": {
+                                                                                                                      "rx_desc_1": {
+                                                                                                                        "rx_desc_2": {
+                                                                                                                          "rx_desc_3": {
+                                                                                                                          ]
+                                                                                                                        },
+,
+                                                                                                                        "dma_engine_7": {
+                                                                                                                          "tx_descs": [
+                                                                                                                            "tx_desc_0": {
+                                                                                                                              "tx_desc_1": {
+                                                                                                                                "tx_desc_2": {
+                                                                                                                                  "tx_desc_3": {
+                                                                                                                                  ],
+                                                                                                                                  "rx_descs": [
+                                                                                                                                    "rx_desc_0": {
+                                                                                                                                      "rx_desc_1": {
+                                                                                                                                        "rx_desc_2": {
+                                                                                                                                          "rx_desc_3": {
+                                                                                                                                          ]
+                                                                                                                                        },
+,
+                                                                                                                                        "dma_engine_8": {
+                                                                                                                                          "tx_descs": [
+                                                                                                                                            "tx_desc_0": {
+                                                                                                                                              "tx_desc_1": {
+                                                                                                                                                "tx_desc_2": {
+                                                                                                                                                  "tx_desc_3": {
+                                                                                                                                                  ],
+                                                                                                                                                  "rx_descs": [
+                                                                                                                                                    "rx_desc_0": {
+                                                                                                                                                      "rx_desc_1": {
+                                                                                                                                                        "rx_desc_2": {
+                                                                                                                                                          "rx_desc_3": {
+                                                                                                                                                          ]
+                                                                                                                                                        },
+,
+                                                                                                                                                        "dma_engine_9": {
+                                                                                                                                                          "tx_descs": [
+                                                                                                                                                            "tx_desc_0": {
+                                                                                                                                                              "tx_desc_1": {
+                                                                                                                                                                "tx_desc_2": {
+                                                                                                                                                                  "tx_desc_3": {
+                                                                                                                                                                  ],
+                                                                                                                                                                  "rx_descs": [
+                                                                                                                                                                    "rx_desc_0": {
+                                                                                                                                                                      "rx_desc_1": {
+                                                                                                                                                                        "rx_desc_2": {
+                                                                                                                                                                          "rx_desc_3": {
+                                                                                                                                                                          ]
+                                                                                                                                                                        },
+,
+                                                                                                                                                                        "dma_engine_10": {
+                                                                                                                                                                          "tx_descs": [
+                                                                                                                                                                            "tx_desc_0": {
+                                                                                                                                                                              "tx_desc_1": {
+                                                                                                                                                                                "tx_desc_2": {
+                                                                                                                                                                                  "tx_desc_3": {
+                                                                                                                                                                                  ],
+                                                                                                                                                                                  "rx_descs": [
+                                                                                                                                                                                    "rx_desc_0": {
+                                                                                                                                                                                      "rx_desc_1": {
+                                                                                                                                                                                        "rx_desc_2": {
+                                                                                                                                                                                          "rx_desc_3": {
+                                                                                                                                                                                          ]
+                                                                                                                                                                                        },
+,
+                                                                                                                                                                                        "dma_engine_11": {
+                                                                                                                                                                                          "tx_descs": [
+                                                                                                                                                                                            "tx_desc_0": {
+                                                                                                                                                                                              "tx_desc_1": {
+                                                                                                                                                                                                "tx_desc_2": {
+                                                                                                                                                                                                  "tx_desc_3": {
+                                                                                                                                                                                                  ],
+                                                                                                                                                                                                  "rx_descs": [
+                                                                                                                                                                                                    "rx_desc_0": {
+                                                                                                                                                                                                      "rx_desc_1": {
+                                                                                                                                                                                                        "rx_desc_2": {
+                                                                                                                                                                                                          "rx_desc_3": {
+                                                                                                                                                                                                          ]
+                                                                                                                                                                                                        },
+,
+                                                                                                                                                                                                        "dma_engine_12": {
+                                                                                                                                                                                                          "tx_descs": [
+                                                                                                                                                                                                            "tx_desc_0": {
+                                                                                                                                                                                                              "tx_desc_1": {
+                                                                                                                                                                                                                "tx_desc_2": {
+                                                                                                                                                                                                                  "tx_desc_3": {
+                                                                                                                                                                                                                  ],
+                                                                                                                                                                                                                  "rx_descs": [
+                                                                                                                                                                                                                    "rx_desc_0": {
+                                                                                                                                                                                                                      "rx_desc_1": {
+                                                                                                                                                                                                                        "rx_desc_2": {
+                                                                                                                                                                                                                          "rx_desc_3": {
+                                                                                                                                                                                                                          ]
+                                                                                                                                                                                                                        },
+,
+                                                                                                                                                                                                                        "dma_engine_13": {
+                                                                                                                                                                                                                          "tx_descs": [
+                                                                                                                                                                                                                            "tx_desc_0": {
+                                                                                                                                                                                                                              "tx_desc_1": {
+                                                                                                                                                                                                                                "tx_desc_2": {
+                                                                                                                                                                                                                                  "tx_desc_3": {
+                                                                                                                                                                                                                                  ],
+                                                                                                                                                                                                                                  "rx_descs": [
+                                                                                                                                                                                                                                    "rx_desc_0": {
+                                                                                                                                                                                                                                      "rx_desc_1": {
+                                                                                                                                                                                                                                        "rx_desc_2": {
+                                                                                                                                                                                                                                          "rx_desc_3": {
+                                                                                                                                                                                                                                          ]
+                                                                                                                                                                                                                                        },
+,
+                                                                                                                                                                                                                                        "dma_engine_14": {
+                                                                                                                                                                                                                                          "tx_descs": [
+                                                                                                                                                                                                                                            "tx_desc_0": {
+                                                                                                                                                                                                                                              "tx_desc_1": {
+                                                                                                                                                                                                                                                "tx_desc_2": {
+                                                                                                                                                                                                                                                  "tx_desc_3": {
+                                                                                                                                                                                                                                                  ],
+                                                                                                                                                                                                                                                  "rx_descs": [
+                                                                                                                                                                                                                                                    "rx_desc_0": {
+                                                                                                                                                                                                                                                      "rx_desc_1": {
+                                                                                                                                                                                                                                                        "rx_desc_2": {
+                                                                                                                                                                                                                                                          "rx_desc_3": {
+                                                                                                                                                                                                                                                          ]
+                                                                                                                                                                                                                                                        },
+,
+                                                                                                                                                                                                                                                        "dma_engine_15": {
+                                                                                                                                                                                                                                                          "tx_descs": [
+                                                                                                                                                                                                                                                            "tx_desc_0": {
+                                                                                                                                                                                                                                                              "tx_desc_1": {
+                                                                                                                                                                                                                                                                "tx_desc_2": {
+                                                                                                                                                                                                                                                                  "tx_desc_3": {
+                                                                                                                                                                                                                                                                  ],
+                                                                                                                                                                                                                                                                  "rx_descs": [
+                                                                                                                                                                                                                                                                    "rx_desc_0": {
+                                                                                                                                                                                                                                                                      "rx_desc_1": {
+                                                                                                                                                                                                                                                                        "rx_desc_2": {
+                                                                                                                                                                                                                                                                          "rx_desc_3": {
+                                                                                                                                                                                                                                                                          ]
+                                                                                                                                                                                                                                                                        },
+                                                                                                                                                                                                                                                                      ],
+                                                                                                                                                                                                                                                                    }
+  }

@@ -2,6 +2,10 @@
 
 Queue: [`docs/queues/Q1Q2.md`](../../docs/queues/Q1Q2.md). State: [`QUEUE_STATE.md`](QUEUE_STATE.md). Ledger: `~/runs/ledger.jsonl` → [`ledger.jsonl`](ledger.jsonl). Times ET unless marked UTC. Q3 (Nov 19–27, [`docs/queues/Q3.md`](../../docs/queues/Q3.md)): newest Q3 entries directly below.
 
+## 2026-11-28 22:27 → 2026-11-29 07:03 ET — Q6 T1: V vs C at 2048 replicated (Measured)
+
+`bench_q4.sh q6_t1 2048 5 B C V` (Q5 T6 harness), 15/15 reports; `results/phase1/bench_q6_t1.json`. B 10.935 ± 0.024, C 10.363 ± 0.029, V 10.113 ± 0.027 ms. **V − C −0.250 ms (2 × pooled std 0.056), paired −0.204 / −0.235 / −0.283 / −0.216 / −0.312 → replicated** (frozen session: −0.194, 2σ 0.314, not significant because of V r3). V − B −0.822 (−7.52%), C − B −0.572 (−5.23%). Runs take ~33–39 min each (load ~15 min, warmup → exit ~18 min), so T1 took 8.6 h, not the ~3 h estimated. Details: `results/final/SUPPLEMENT.md` T1.
+
 ## 2026-11-28 22:30 ET — Q6 state on start (Measured)
 
 - Commit `64af947` (`phase0/trn2-setup`, in sync with `mine`); queue `docs/queues/Q6.md`; CLAUDE.md reading list → Q6.

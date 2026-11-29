@@ -2,6 +2,11 @@
 
 Queue: [`docs/queues/Q1Q2.md`](../../docs/queues/Q1Q2.md). State: [`QUEUE_STATE.md`](QUEUE_STATE.md). Ledger: `~/runs/ledger.jsonl` → [`ledger.jsonl`](ledger.jsonl). Times ET unless marked UTC. Q3 (Nov 19–27, [`docs/queues/Q3.md`](../../docs/queues/Q3.md)): newest Q3 entries directly below.
 
+## 2026-11-29 07:03 → 09:05 ET — Q6 T2: v1.1 at 8192 — XLA, B pass; V fails worst_pos (Measured)
+
+Runs `p1_q6_t2_{xla,B,V}_s8192` (all `EXIT_STATUS=0`; XLA compile + capture 82 min, B 18 min, V 12 min). XLA PASS (KL 2.2588e-3), B PASS (ratio 0.856), **V FAIL: `worst_pos` 2 gross positions** (p40/87, p42/93; max KL 0.961; ratio 0.988; ppl 8.3873; all other rows pass). XLA and B 8192 captures are bit-identical to their 4096 captures; V differs from V 4096 at 96% of positions (76 top-1 changes), and V 2048 vs V 4096 already at 98% (94): the megakernel's numerics vary with bucket length (Hypothesis: attention reduction order depends on tile count). Positions < 768 only. `results/phase1/q6_t2_s8192/`, `results/final/SUPPLEMENT.md` T2.
+- Discrepancy with the frozen summary: `SUMMARY_FINAL.md` gives V 8192 = 10.313 ms with no accuracy check at 8192; V's 8192 build fails v1.1 (frozen files not edited; recorded in SUPPLEMENT).
+
 ## 2026-11-28 22:27 → 2026-11-29 07:03 ET — Q6 T1: V vs C at 2048 replicated (Measured)
 
 `bench_q4.sh q6_t1 2048 5 B C V` (Q5 T6 harness), 15/15 reports; `results/phase1/bench_q6_t1.json`. B 10.935 ± 0.024, C 10.363 ± 0.029, V 10.113 ± 0.027 ms. **V − C −0.250 ms (2 × pooled std 0.056), paired −0.204 / −0.235 / −0.283 / −0.216 / −0.312 → replicated** (frozen session: −0.194, 2σ 0.314, not significant because of V r3). V − B −0.822 (−7.52%), C − B −0.572 (−5.23%). Runs take ~33–39 min each (load ~15 min, warmup → exit ~18 min), so T1 took 8.6 h, not the ~3 h estimated. Details: `results/final/SUPPLEMENT.md` T1.

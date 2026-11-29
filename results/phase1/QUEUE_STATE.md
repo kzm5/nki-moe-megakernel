@@ -66,15 +66,15 @@ Updated: 2026-11-23 16:10 ET. **Q3 done** (all tasks; `SUMMARY_Q3.md`), ahead of
 
 # Q6 queue state (queue: `docs/queues/Q6.md`, read-only; Nov 28–30)
 
-Updated: 2026-11-29 07:10 ET. Deadlines (ET): no new device job after Sun Nov 30 15:00; pushed and idle by 18:00. Results → `results/final/SUPPLEMENT.md` (post-freeze supplementary); `results/final/` frozen otherwise.
+Updated: 2026-11-29 09:25 ET. Deadlines (ET): no new device job after Sun Nov 30 15:00; pushed and idle by 18:00. Results → `results/final/SUPPLEMENT.md` (post-freeze supplementary); `results/final/` frozen otherwise.
 
 ## Tasks
 | Task | Status | Paths |
 |---|---|---|
 | Start of session | done Nov 28 22:30 | FINDINGS "Q6 state on start"; CLAUDE.md reading list → Q6 |
 | T1 V vs C at 2048, n=5 | done Nov 29 07:03: **replicated**, V − C −0.250 ms (2σ 0.056), 5/5 rounds negative; 15/15 reports (all `EXIT_STATUS=1` after the report: `/tmp/nxd_model` gone) | `tools/q6_t1.sh`, `bench_q6_t1.json`, SUPPLEMENT T1 |
-| T2 validate 8192 builds (5 h box) | running (XLA 8192 compile + capture from 07:03; box to 12:03) | `tools/q6_chain.sh t2`, log `~/runs/p1/q6_chain.log` |
-| T3 retry C at 8192 (2 h box, last) | pending | |
+| T2 validate 8192 builds (5 h box) | done Nov 29 09:05 (2.0 h): XLA, B PASS (bit-identical to their 4096 builds); **V FAIL** (`worst_pos`, 2 gross positions); positions < 768 only | `results/phase1/q6_t2_s8192/`, SUPPLEMENT T2 |
+| T3 retry C at 8192 (2 h box, last) | running (started 09:07) | `tools/q6_chain.sh t3`, `~/runs/p1/q6_t3/` |
 | Wrap-up | pending | |
 
 # Q4Q5 queue state (queue: `docs/queues/Q4Q5.md`, read-only; Nov 24–29)
